@@ -2,6 +2,7 @@ import { useNavigate } from "react-router";
 import { useTranslation } from "react-i18next";
 import { Trash2 } from "lucide-react";
 import { Button } from "../ui/Button";
+import { getSourceMeta, matchPath, parseSource } from "../../lib/sources";
 import { useRecentGames } from "../../hooks/useRecentGames";
 import type { RecentGame } from "../../hooks/useRecentGames";
 
@@ -33,7 +34,7 @@ export function RecentGamesCard() {
       </div>
       <ul className="flex flex-1 min-h-0 flex-col gap-1 overflow-y-auto" role="list">
         {games.map((game) => (
-          <RecentGameRow key={game.eventId} game={game} />
+          <RecentGameRow key={`${parseSource(game.source)}:${game.eventId}`} game={game} />
         ))}
       </ul>
     </section>
@@ -43,12 +44,14 @@ export function RecentGamesCard() {
 function RecentGameRow({ game }: { game: RecentGame }) {
   const { t } = useTranslation();
   const navigate = useNavigate();
+  const source = parseSource(game.source);
+  const { label, icon } = getSourceMeta(source);
 
   return (
     <li>
       <button
         type="button"
-        onClick={() => navigate(`/match/${game.eventId}`)}
+        onClick={() => navigate(matchPath(game.eventId, source))}
         className="flex w-full flex-col gap-0.5 rounded-lg px-3 py-2 text-left transition-colors hover:bg-surface-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-bg"
       >
         <div className="grid grid-cols-[1fr_auto_1fr] items-baseline gap-2 text-sm">
@@ -64,7 +67,17 @@ function RecentGameRow({ game }: { game: RecentGame }) {
           <span className="min-w-0 truncate text-right text-[11px] text-text-dim">
             {game.tournamentName}
           </span>
-          <span />
+          <span className="flex justify-center">
+            <img
+              src={icon}
+              alt={label}
+              title={label}
+              width={16}
+              height={16}
+              className="h-4 w-4 rounded-sm"
+              draggable={false}
+            />
+          </span>
           <span className="shrink-0 text-left text-[11px] tabular-nums text-text-dim">
             {game.date}
           </span>

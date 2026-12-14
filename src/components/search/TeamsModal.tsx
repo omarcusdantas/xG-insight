@@ -2,12 +2,14 @@ import { useEffect, useState } from "react";
 import { useTranslation } from "react-i18next";
 import { Modal } from "../ui/Modal";
 import { searchTeams } from "../../lib/searchTeams";
+import type { Source } from "../../lib/sources";
 import type { TeamSearchResult } from "../../types/teamSearch";
 
 interface TeamsModalProps {
   open: boolean;
   onClose: () => void;
   query: string;
+  source: Source;
   onSelectTeam: (team: TeamSearchResult["entity"]) => void;
 }
 
@@ -17,7 +19,7 @@ type State =
   | { status: "error"; message: string }
   | { status: "ready"; results: TeamSearchResult[] };
 
-export function TeamsModal({ open, onClose, query, onSelectTeam }: TeamsModalProps) {
+export function TeamsModal({ open, onClose, query, source, onSelectTeam }: TeamsModalProps) {
   const { t } = useTranslation();
   const [state, setState] = useState<State>({ status: "idle" });
 
@@ -34,7 +36,7 @@ export function TeamsModal({ open, onClose, query, onSelectTeam }: TeamsModalPro
 
     const controller = new AbortController();
     setState({ status: "loading" });
-    searchTeams(trimmed)
+    searchTeams(trimmed, source)
       .then((results) => {
         if (!controller.signal.aborted) setState({ status: "ready", results });
       })
@@ -44,7 +46,7 @@ export function TeamsModal({ open, onClose, query, onSelectTeam }: TeamsModalPro
       });
 
     return () => controller.abort();
-  }, [open, query, t]);
+  }, [open, query, source, t]);
 
   return (
     <Modal open={open} onClose={onClose} title={t("teamsModal.title")}>

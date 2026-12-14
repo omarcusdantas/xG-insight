@@ -25,7 +25,11 @@ export function ShotDetail() {
   return (
     <div className="flex flex-col gap-3 pt-3">
       <Row label={t("shot.player")} value={shot.player.name} emphasis />
-      <Row label={t("shot.time")} value={`${shot.time}'`} valueClass="text-accent" />
+      <Row
+        label={t("shot.time")}
+        value={shot.addedTime ? `${shot.time}+${shot.addedTime}'` : `${shot.time}'`}
+        valueClass="text-accent"
+      />
       <Row label={t("shot.xg")} value={shot.xg.toFixed(2)} valueClass="text-cyan" />
       <Row label={t("shot.xgot")} value={(shot.xgot || 0).toFixed(2)} valueClass="text-green" />
       <ShotResultBadge label={t("shot.result")} shotType={shot.shotType} />
@@ -59,13 +63,15 @@ type ShotResultBadgeProps = {
 };
 
 function ShotResultBadge({ label, shotType }: ShotResultBadgeProps) {
+  const { t } = useTranslation();
+
   return (
     <div className="flex items-center justify-between border-t border-border pt-3">
       <span className="text-xs font-semibold uppercase tracking-wide text-text-dim">{label}</span>
       <span
         className={`inline-block rounded-md px-2.5 py-1 text-xs font-bold uppercase tracking-wide ${SHOT_BADGE[shotType]}`}
       >
-        {shotType}
+        {t(`shot.types.${shotType}`)}
       </span>
     </div>
   );

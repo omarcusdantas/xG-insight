@@ -1,0 +1,2915 @@
+{
+    "shotmap": [
+        {
+            "player": {
+                "name": "Puma Rodr\u00edguez",
+                "firstName": "Jose Luis",
+                "lastName": "Rodriguez",
+                "slug": "puma-rodriguez",
+                "shortName": "P. Rodr\u00edguez",
+                "position": "D",
+                "jerseyNumber": "2",
+                "userCount": 3139,
+                "gender": "M",
+                "sofascoreId": "xnhpyt",
+                "id": 877591,
+                "fieldTranslations": {
+                    "nameTranslation": {
+                        "ar": "\u062e\u0648\u0633\u064a\u0647 \u0644\u0648\u064a\u0633 \u0631\u0648\u062f\u0631\u064a\u063a\u064a\u0632",
+                        "bn": "\u09b9\u09cb\u09b8\u09c7 \u09b2\u09c1\u0987\u09b8 \u09b0\u09a6\u09cd\u09b0\u09bf\u0997\u09c7\u099c",
+                        "hi": "\u091c\u094b\u0938 \u0932\u0941\u0907\u0938 \u0930\u094b\u0921\u094d\u0930\u093f\u0917\u094d\u091c\u093c",
+                        "ru": "\u041f\u0443\u043c\u0430 \u0420\u043e\u0434\u0440\u0438\u0433\u0435\u0441"
+                    },
+                    "shortNameTranslation": {
+                        "ar": "\u062e. \u0644. \u0631\u0648\u062f\u0631\u064a\u063a\u064a\u0632",
+                        "bn": "\u099c\u09c7. \u098f\u09b2. \u09b0\u09a6\u09cd\u09b0\u09bf\u0997\u09c7\u099c",
+                        "hi": "\u091c\u0947. \u090f\u0932. \u0930\u094b\u0921\u094d\u0930\u093f\u0917\u094d\u091c\u093c",
+                        "ru": "\u041f. \u0420\u043e\u0434\u0440\u0438\u0433\u0435\u0441"
+                    }
+                }
+            },
+            "isHome": true,
+            "shotType": "miss",
+            "situation": "set-piece",
+            "playerCoordinates": {
+                "x": 3.8,
+                "y": 40.1,
+                "z": 0
+            },
+            "bodyPart": "head",
+            "goalMouthLocation": "left",
+            "goalMouthCoordinates": {
+                "x": 0,
+                "y": 62,
+                "z": 27.8
+            },
+            "xg": 0.054444041103125,
+            "xgot": 0,
+            "goalkeeper": {
+                "name": "Gabriel Braz\u00e3o",
+                "firstName": "Gabriel",
+                "lastName": "Brazao",
+                "slug": "gabriel-brazao",
+                "shortName": "G. Braz\u00e3o",
+                "position": "G",
+                "jerseyNumber": "77",
+                "userCount": 4001,
+                "gender": "M",
+                "sofascoreId": "ee5sw8",
+                "id": 905448,
+                "fieldTranslations": {
+                    "nameTranslation": {
+                        "ar": "\u063a\u0627\u0628\u0631\u064a\u064a\u0644 \u0628\u0631\u0627\u0632\u0627\u0648",
+                        "bn": "\u0997\u09cd\u09af\u09be\u09ac\u09cd\u09b0\u09bf\u09af\u09bc\u09c7\u09b2 \u09ac\u09cd\u09b0\u09be\u099c\u09be\u0993",
+                        "hi": "\u0917\u0947\u092c\u094d\u0930\u093f\u092f\u0932 \u092c\u094d\u0930\u093e\u091c\u093c\u093e\u0913",
+                        "ru": "\u0413\u0430\u0431\u0440\u0438\u044d\u043b\u044c \u0411\u0440\u0430\u0437\u0430\u043e"
+                    },
+                    "shortNameTranslation": {
+                        "ar": "\u063a. \u0628\u0631\u0627\u0632\u0627\u0648",
+                        "bn": "\u099c\u09bf. \u09ac\u09cd\u09b0\u09be\u099c\u09be\u0993",
+                        "hi": "\u091c\u0940. \u092c\u094d\u0930\u093e\u091c\u093c\u093e\u0913",
+                        "ru": "\u0413. \u0411\u0440\u0430\u0437\u0430\u043e"
+                    }
+                }
+            },
+            "id": 7992638,
+            "time": 90,
+            "addedTime": 2,
+            "timeSeconds": 5499,
+            "draw": {
+                "start": {
+                    "x": 40.1,
+                    "y": 3.8
+                },
+                "end": {
+                    "x": 38,
+                    "y": 0
+                },
+                "goal": {
+                    "x": 38,
+                    "y": 72.2
+                }
+            },
+            "incidentType": "shot",
+            "reversedPeriodTime": 1,
+            "reversedPeriodTimeSeconds": 801,
+            "periodTimeSeconds": 99
+        },
+        {
+            "player": {
+                "name": "Neymar",
+                "firstName": "Neymar",
+                "lastName": "Neymar",
+                "slug": "neymar",
+                "shortName": "Neymar",
+                "position": "F",
+                "jerseyNumber": "10",
+                "userCount": 1493926,
+                "gender": "M",
+                "sofascoreId": "Neymar",
+                "id": 124712,
+                "fieldTranslations": {
+                    "nameTranslation": {
+                        "ar": "\u0646\u064a\u0645\u0627\u0631",
+                        "bn": "\u09a8\u09c7\u0987\u09ae\u09be\u09b0",
+                        "hi": "\u0928\u0947\u092e\u093e\u0930",
+                        "ru": "\u041d\u0435\u0439\u043c\u0430\u0440"
+                    },
+                    "shortNameTranslation": {
+                        "ar": "\u0646\u064a\u0645\u0627\u0631",
+                        "bn": "\u09a8\u09c7\u0987\u09ae\u09be\u09b0",
+                        "hi": "\u0928\u0947\u092e\u093e\u0930",
+                        "ru": "\u041d\u0435\u0439\u043c\u0430\u0440"
+                    }
+                }
+            },
+            "isHome": false,
+            "shotType": "miss",
+            "situation": "assisted",
+            "playerCoordinates": {
+                "x": 18.3,
+                "y": 62.7,
+                "z": 0
+            },
+            "bodyPart": "right-foot",
+            "goalMouthLocation": "left",
+            "goalMouthCoordinates": {
+                "x": 0,
+                "y": 63.7,
+                "z": 5.6
+            },
+            "xg": 0.077542141079903,
+            "xgot": 0,
+            "goalkeeper": {
+                "name": "L\u00e9o Jardim",
+                "firstName": "Leo",
+                "lastName": "Jardim",
+                "slug": "leo-jardim",
+                "shortName": "L. Jardim",
+                "position": "G",
+                "jerseyNumber": "1",
+                "userCount": 6674,
+                "gender": "M",
+                "sofascoreId": "leocjardim",
+                "id": 595598,
+                "fieldTranslations": {
+                    "nameTranslation": {
+                        "ar": "\u0644\u064a\u0648 \u062c\u0627\u0631\u062f\u064a\u0645",
+                        "bn": "\u09b2\u09bf\u0993 \u099c\u09be\u09b0\u09cd\u09a6\u09bf\u09ae",
+                        "hi": "\u0932\u093f\u092f\u094b \u091c\u093e\u0930\u094d\u0921\u093f\u092e",
+                        "ru": "\u041b\u0435\u043e \u0416\u0430\u0440\u0434\u0438\u043d"
+                    },
+                    "shortNameTranslation": {
+                        "ar": "\u0644. \u062c\u0627\u0631\u062f\u064a\u0645",
+                        "bn": "\u098f\u09b2. \u099c\u09be\u09b0\u09cd\u09a6\u09bf\u09ae",
+                        "hi": "\u090f\u0932. \u091c\u093e\u0930\u094d\u0921\u093f\u092e",
+                        "ru": "\u041b. \u0416\u0430\u0440\u0434\u0438\u043d"
+                    }
+                }
+            },
+            "id": 7992621,
+            "time": 90,
+            "timeSeconds": 5359,
+            "draw": {
+                "start": {
+                    "x": 62.7,
+                    "y": 18.3
+                },
+                "end": {
+                    "x": 36.3,
+                    "y": 0
+                },
+                "goal": {
+                    "x": 36.3,
+                    "y": 94.4
+                }
+            },
+            "incidentType": "shot",
+            "reversedPeriodTime": 1,
+            "reversedPeriodTimeSeconds": 41,
+            "periodTimeSeconds": 2659
+        },
+        {
+            "player": {
+                "name": "Andr\u00e9s G\u00f3mez",
+                "firstName": "Andres",
+                "lastName": "Gomez",
+                "slug": "andres-gomez",
+                "shortName": "A. G\u00f3mez",
+                "position": "M",
+                "jerseyNumber": "11",
+                "userCount": 7367,
+                "gender": "M",
+                "sofascoreId": "rs5j7e",
+                "id": 1160386,
+                "fieldTranslations": {
+                    "nameTranslation": {
+                        "ar": "\u0623\u0646\u062f\u0631\u064a\u0633 \u063a\u0648\u0645\u064a\u0632",
+                        "bn": "\u0986\u09a8\u09cd\u09a6\u09cd\u09b0\u09c7\u09b8 \u0997\u09cb\u09ae\u09c7\u099c",
+                        "hi": "\u090f\u0928\u094d\u0921\u094d\u0930\u0947\u0938 \u0917\u094b\u092e\u0947\u091c\u093c",
+                        "ru": "\u0410\u043d\u0434\u0440\u0435\u0441 \u0413\u043e\u043c\u0435\u0441"
+                    },
+                    "shortNameTranslation": {
+                        "ar": "\u0623. \u063a\u0648\u0645\u064a\u0632",
+                        "bn": "\u098f. \u0997\u09cb\u09ae\u09c7\u099c",
+                        "hi": "\u090f. \u0917\u094b\u092e\u0947\u091c\u093c",
+                        "ru": "\u0410. \u0413\u043e\u043c\u0435\u0441"
+                    }
+                }
+            },
+            "isHome": true,
+            "shotType": "block",
+            "situation": "assisted",
+            "playerCoordinates": {
+                "x": 11.7,
+                "y": 35.4,
+                "z": 0
+            },
+            "bodyPart": "right-foot",
+            "goalMouthLocation": "low-right",
+            "goalMouthCoordinates": {
+                "x": 0,
+                "y": 47.7,
+                "z": 8.3
+            },
+            "blockCoordinates": {
+                "x": 10.8,
+                "y": 36.5,
+                "z": 0
+            },
+            "xg": 0.041763506829739,
+            "xgot": 0,
+            "goalkeeper": {
+                "name": "Gabriel Braz\u00e3o",
+                "firstName": "Gabriel",
+                "lastName": "Brazao",
+                "slug": "gabriel-brazao",
+                "shortName": "G. Braz\u00e3o",
+                "position": "G",
+                "jerseyNumber": "77",
+                "userCount": 4001,
+                "gender": "M",
+                "sofascoreId": "ee5sw8",
+                "id": 905448,
+                "fieldTranslations": {
+                    "nameTranslation": {
+                        "ar": "\u063a\u0627\u0628\u0631\u064a\u064a\u0644 \u0628\u0631\u0627\u0632\u0627\u0648",
+                        "bn": "\u0997\u09cd\u09af\u09be\u09ac\u09cd\u09b0\u09bf\u09af\u09bc\u09c7\u09b2 \u09ac\u09cd\u09b0\u09be\u099c\u09be\u0993",
+                        "hi": "\u0917\u0947\u092c\u094d\u0930\u093f\u092f\u0932 \u092c\u094d\u0930\u093e\u091c\u093c\u093e\u0913",
+                        "ru": "\u0413\u0430\u0431\u0440\u0438\u044d\u043b\u044c \u0411\u0440\u0430\u0437\u0430\u043e"
+                    },
+                    "shortNameTranslation": {
+                        "ar": "\u063a. \u0628\u0631\u0627\u0632\u0627\u0648",
+                        "bn": "\u099c\u09bf. \u09ac\u09cd\u09b0\u09be\u099c\u09be\u0993",
+                        "hi": "\u091c\u0940. \u092c\u094d\u0930\u093e\u091c\u093c\u093e\u0913",
+                        "ru": "\u0413. \u0411\u0440\u0430\u0437\u0430\u043e"
+                    }
+                }
+            },
+            "id": 7992548,
+            "time": 87,
+            "timeSeconds": 5187,
+            "draw": {
+                "start": {
+                    "x": 35.4,
+                    "y": 11.7
+                },
+                "block": {
+                    "x": 36.5,
+                    "y": 10.8
+                },
+                "end": {
+                    "x": 52.3,
+                    "y": 0
+                },
+                "goal": {
+                    "x": 52.3,
+                    "y": 91.7
+                }
+            },
+            "incidentType": "shot",
+            "reversedPeriodTime": 4,
+            "reversedPeriodTimeSeconds": 213,
+            "periodTimeSeconds": 2487
+        },
+        {
+            "player": {
+                "name": "Neymar",
+                "firstName": "Neymar",
+                "lastName": "Neymar",
+                "slug": "neymar",
+                "shortName": "Neymar",
+                "position": "F",
+                "jerseyNumber": "10",
+                "userCount": 1493926,
+                "gender": "M",
+                "sofascoreId": "Neymar",
+                "id": 124712,
+                "fieldTranslations": {
+                    "nameTranslation": {
+                        "ar": "\u0646\u064a\u0645\u0627\u0631",
+                        "bn": "\u09a8\u09c7\u0987\u09ae\u09be\u09b0",
+                        "hi": "\u0928\u0947\u092e\u093e\u0930",
+                        "ru": "\u041d\u0435\u0439\u043c\u0430\u0440"
+                    },
+                    "shortNameTranslation": {
+                        "ar": "\u0646\u064a\u0645\u0627\u0631",
+                        "bn": "\u09a8\u09c7\u0987\u09ae\u09be\u09b0",
+                        "hi": "\u0928\u0947\u092e\u093e\u0930",
+                        "ru": "\u041d\u0435\u0439\u043c\u0430\u0440"
+                    }
+                }
+            },
+            "isHome": false,
+            "shotType": "miss",
+            "situation": "free-kick",
+            "playerCoordinates": {
+                "x": 24.8,
+                "y": 46.2,
+                "z": 0
+            },
+            "bodyPart": "right-foot",
+            "goalMouthLocation": "close-right",
+            "goalMouthCoordinates": {
+                "x": 0,
+                "y": 43.2,
+                "z": 27.8
+            },
+            "xg": 0.079349286854267,
+            "xgot": 0,
+            "goalkeeper": {
+                "name": "L\u00e9o Jardim",
+                "firstName": "Leo",
+                "lastName": "Jardim",
+                "slug": "leo-jardim",
+                "shortName": "L. Jardim",
+                "position": "G",
+                "jerseyNumber": "1",
+                "userCount": 6674,
+                "gender": "M",
+                "sofascoreId": "leocjardim",
+                "id": 595598,
+                "fieldTranslations": {
+                    "nameTranslation": {
+                        "ar": "\u0644\u064a\u0648 \u062c\u0627\u0631\u062f\u064a\u0645",
+                        "bn": "\u09b2\u09bf\u0993 \u099c\u09be\u09b0\u09cd\u09a6\u09bf\u09ae",
+                        "hi": "\u0932\u093f\u092f\u094b \u091c\u093e\u0930\u094d\u0921\u093f\u092e",
+                        "ru": "\u041b\u0435\u043e \u0416\u0430\u0440\u0434\u0438\u043d"
+                    },
+                    "shortNameTranslation": {
+                        "ar": "\u0644. \u062c\u0627\u0631\u062f\u064a\u0645",
+                        "bn": "\u098f\u09b2. \u099c\u09be\u09b0\u09cd\u09a6\u09bf\u09ae",
+                        "hi": "\u090f\u0932. \u091c\u093e\u0930\u094d\u0921\u093f\u092e",
+                        "ru": "\u041b. \u0416\u0430\u0440\u0434\u0438\u043d"
+                    }
+                }
+            },
+            "id": 7992536,
+            "time": 85,
+            "timeSeconds": 5072,
+            "draw": {
+                "start": {
+                    "x": 46.2,
+                    "y": 24.8
+                },
+                "end": {
+                    "x": 56.8,
+                    "y": 0
+                },
+                "goal": {
+                    "x": 56.8,
+                    "y": 72.2
+                }
+            },
+            "incidentType": "shot",
+            "reversedPeriodTime": 6,
+            "reversedPeriodTimeSeconds": 328,
+            "periodTimeSeconds": 2372
+        },
+        {
+            "player": {
+                "name": "Luan Peres",
+                "firstName": "Luan",
+                "lastName": "Peres",
+                "slug": "luan-peres",
+                "shortName": "L. Peres",
+                "position": "D",
+                "jerseyNumber": "14",
+                "userCount": 1461,
+                "gender": "M",
+                "sofascoreId": "n3776x",
+                "id": 842098,
+                "fieldTranslations": {
+                    "nameTranslation": {
+                        "ar": "\u0644\u0648\u0627\u0646 \u0628\u064a\u0631\u064a\u0633",
+                        "bn": "\u09b2\u09c1\u09af\u09bc\u09be\u09a8 \u09aa\u09c7\u09b0\u09c7\u099c",
+                        "hi": "\u0932\u0941\u0906\u0928 \u092a\u0947\u0930\u0947\u0938",
+                        "ru": "\u041b\u0443\u0430\u043d \u041f\u0435\u0440\u0435\u0441"
+                    },
+                    "shortNameTranslation": {
+                        "ar": "\u0644. \u0628\u064a\u0631\u064a\u0633",
+                        "bn": "\u098f\u09b2. \u09aa\u09c7\u09b0\u09c7\u099c",
+                        "hi": "\u090f\u0932. \u092a\u0947\u0930\u0947\u0938",
+                        "ru": "\u041b. \u041f\u0435\u0440\u0435\u0441"
+                    }
+                }
+            },
+            "isHome": false,
+            "shotType": "goal",
+            "goalType": "regular",
+            "situation": "set-piece",
+            "playerCoordinates": {
+                "x": 6.6,
+                "y": 53.2,
+                "z": 0
+            },
+            "bodyPart": "left-foot",
+            "goalMouthLocation": "high-right",
+            "goalMouthCoordinates": {
+                "x": 0,
+                "y": 48.1,
+                "z": 29.1
+            },
+            "xg": 0.46709808707237,
+            "xgot": 0.77536207437515,
+            "goalkeeper": {
+                "name": "L\u00e9o Jardim",
+                "firstName": "Leo",
+                "lastName": "Jardim",
+                "slug": "leo-jardim",
+                "shortName": "L. Jardim",
+                "position": "G",
+                "jerseyNumber": "1",
+                "userCount": 6674,
+                "gender": "M",
+                "sofascoreId": "leocjardim",
+                "id": 595598,
+                "fieldTranslations": {
+                    "nameTranslation": {
+                        "ar": "\u0644\u064a\u0648 \u062c\u0627\u0631\u062f\u064a\u0645",
+                        "bn": "\u09b2\u09bf\u0993 \u099c\u09be\u09b0\u09cd\u09a6\u09bf\u09ae",
+                        "hi": "\u0932\u093f\u092f\u094b \u091c\u093e\u0930\u094d\u0921\u093f\u092e",
+                        "ru": "\u041b\u0435\u043e \u0416\u0430\u0440\u0434\u0438\u043d"
+                    },
+                    "shortNameTranslation": {
+                        "ar": "\u0644. \u062c\u0627\u0631\u062f\u064a\u0645",
+                        "bn": "\u098f\u09b2. \u099c\u09be\u09b0\u09cd\u09a6\u09bf\u09ae",
+                        "hi": "\u090f\u0932. \u091c\u093e\u0930\u094d\u0921\u093f\u092e",
+                        "ru": "\u041b. \u0416\u0430\u0440\u0434\u0438\u043d"
+                    }
+                }
+            },
+            "id": 7992525,
+            "time": 81,
+            "timeSeconds": 4834,
+            "draw": {
+                "start": {
+                    "x": 53.2,
+                    "y": 6.6
+                },
+                "end": {
+                    "x": 51.9,
+                    "y": 0
+                },
+                "goal": {
+                    "x": 51.9,
+                    "y": 70.9
+                }
+            },
+            "incidentType": "shot",
+            "reversedPeriodTime": 10,
+            "reversedPeriodTimeSeconds": 566,
+            "periodTimeSeconds": 2134
+        },
+        {
+            "player": {
+                "name": "Neymar",
+                "firstName": "Neymar",
+                "lastName": "Neymar",
+                "slug": "neymar",
+                "shortName": "Neymar",
+                "position": "F",
+                "jerseyNumber": "10",
+                "userCount": 1493926,
+                "gender": "M",
+                "sofascoreId": "Neymar",
+                "id": 124712,
+                "fieldTranslations": {
+                    "nameTranslation": {
+                        "ar": "\u0646\u064a\u0645\u0627\u0631",
+                        "bn": "\u09a8\u09c7\u0987\u09ae\u09be\u09b0",
+                        "hi": "\u0928\u0947\u092e\u093e\u0930",
+                        "ru": "\u041d\u0435\u0439\u043c\u0430\u0440"
+                    },
+                    "shortNameTranslation": {
+                        "ar": "\u0646\u064a\u0645\u0627\u0631",
+                        "bn": "\u09a8\u09c7\u0987\u09ae\u09be\u09b0",
+                        "hi": "\u0928\u0947\u092e\u093e\u0930",
+                        "ru": "\u041d\u0435\u0439\u043c\u0430\u0440"
+                    }
+                }
+            },
+            "isHome": false,
+            "shotType": "save",
+            "situation": "free-kick",
+            "playerCoordinates": {
+                "x": 22.6,
+                "y": 28.6,
+                "z": 0
+            },
+            "bodyPart": "right-foot",
+            "goalMouthLocation": "low-right",
+            "goalMouthCoordinates": {
+                "x": 0,
+                "y": 47.3,
+                "z": 10.1
+            },
+            "blockCoordinates": {
+                "x": 0.7,
+                "y": 49.3,
+                "z": 0
+            },
+            "xg": 0.045077666640282,
+            "xgot": 0.073419883847237,
+            "goalkeeper": {
+                "name": "L\u00e9o Jardim",
+                "firstName": "Leo",
+                "lastName": "Jardim",
+                "slug": "leo-jardim",
+                "shortName": "L. Jardim",
+                "position": "G",
+                "jerseyNumber": "1",
+                "userCount": 6674,
+                "gender": "M",
+                "sofascoreId": "leocjardim",
+                "id": 595598,
+                "fieldTranslations": {
+                    "nameTranslation": {
+                        "ar": "\u0644\u064a\u0648 \u062c\u0627\u0631\u062f\u064a\u0645",
+                        "bn": "\u09b2\u09bf\u0993 \u099c\u09be\u09b0\u09cd\u09a6\u09bf\u09ae",
+                        "hi": "\u0932\u093f\u092f\u094b \u091c\u093e\u0930\u094d\u0921\u093f\u092e",
+                        "ru": "\u041b\u0435\u043e \u0416\u0430\u0440\u0434\u0438\u043d"
+                    },
+                    "shortNameTranslation": {
+                        "ar": "\u0644. \u062c\u0627\u0631\u062f\u064a\u0645",
+                        "bn": "\u098f\u09b2. \u099c\u09be\u09b0\u09cd\u09a6\u09bf\u09ae",
+                        "hi": "\u090f\u0932. \u091c\u093e\u0930\u094d\u0921\u093f\u092e",
+                        "ru": "\u041b. \u0416\u0430\u0440\u0434\u0438\u043d"
+                    }
+                }
+            },
+            "id": 7992522,
+            "time": 81,
+            "timeSeconds": 4831,
+            "draw": {
+                "start": {
+                    "x": 28.6,
+                    "y": 22.6
+                },
+                "block": {
+                    "x": 49.3,
+                    "y": 0.7
+                },
+                "end": {
+                    "x": 52.7,
+                    "y": 0
+                },
+                "goal": {
+                    "x": 52.7,
+                    "y": 89.9
+                }
+            },
+            "incidentType": "shot",
+            "reversedPeriodTime": 10,
+            "reversedPeriodTimeSeconds": 569,
+            "periodTimeSeconds": 2131
+        },
+        {
+            "player": {
+                "name": "Willian Ar\u00e3o",
+                "slug": "willian-arao",
+                "shortName": "Willian Ar\u00e3o",
+                "position": "M",
+                "jerseyNumber": "15",
+                "userCount": 2311,
+                "gender": "M",
+                "sofascoreId": "z27b6d",
+                "id": 242213,
+                "fieldTranslations": {
+                    "nameTranslation": {
+                        "ar": "\u0648\u064a\u0644\u064a\u0627\u0646 \u0623\u0631\u0627\u0648",
+                        "bn": "\u0989\u0987\u09b2\u09bf\u09af\u09bc\u09be\u09a8 \u0986\u09b0\u09be\u0993",
+                        "hi": "\u0935\u093f\u0932\u0940\u092f\u0928 \u0905\u0930\u093e\u0913",
+                        "ru": "\u0423\u0438\u043b\u043b\u0438\u0430\u043d \u0410\u0440\u0430\u043e"
+                    },
+                    "shortNameTranslation": {
+                        "ar": "\u0648. \u0623\u0631\u0627\u0648",
+                        "bn": "\u0989\u0987\u09b2\u09bf\u09af\u09bc\u09be\u09a8. \u0986\u09b0\u09be\u0993",
+                        "hi": "\u0935\u093f\u0932\u0940\u092f\u0928 \u0905\u0930\u093e\u0913",
+                        "ru": "\u0423. \u0410\u0440\u0430\u043e"
+                    }
+                }
+            },
+            "isHome": false,
+            "shotType": "goal",
+            "goalType": "regular",
+            "situation": "set-piece",
+            "playerCoordinates": {
+                "x": 8,
+                "y": 51.6,
+                "z": 0
+            },
+            "bodyPart": "other",
+            "goalMouthLocation": "high-centre",
+            "goalMouthCoordinates": {
+                "x": 0,
+                "y": 49.1,
+                "z": 22.2
+            },
+            "xg": 0.31657132506371,
+            "xgot": 0.41351491212845,
+            "goalkeeper": {
+                "name": "L\u00e9o Jardim",
+                "firstName": "Leo",
+                "lastName": "Jardim",
+                "slug": "leo-jardim",
+                "shortName": "L. Jardim",
+                "position": "G",
+                "jerseyNumber": "1",
+                "userCount": 6674,
+                "gender": "M",
+                "sofascoreId": "leocjardim",
+                "id": 595598,
+                "fieldTranslations": {
+                    "nameTranslation": {
+                        "ar": "\u0644\u064a\u0648 \u062c\u0627\u0631\u062f\u064a\u0645",
+                        "bn": "\u09b2\u09bf\u0993 \u099c\u09be\u09b0\u09cd\u09a6\u09bf\u09ae",
+                        "hi": "\u0932\u093f\u092f\u094b \u091c\u093e\u0930\u094d\u0921\u093f\u092e",
+                        "ru": "\u041b\u0435\u043e \u0416\u0430\u0440\u0434\u0438\u043d"
+                    },
+                    "shortNameTranslation": {
+                        "ar": "\u0644. \u062c\u0627\u0631\u062f\u064a\u0645",
+                        "bn": "\u098f\u09b2. \u099c\u09be\u09b0\u09cd\u09a6\u09bf\u09ae",
+                        "hi": "\u090f\u0932. \u091c\u093e\u0930\u094d\u0921\u093f\u092e",
+                        "ru": "\u041b. \u0416\u0430\u0440\u0434\u0438\u043d"
+                    }
+                }
+            },
+            "id": 7992459,
+            "time": 77,
+            "timeSeconds": 4588,
+            "draw": {
+                "start": {
+                    "x": 51.6,
+                    "y": 8
+                },
+                "end": {
+                    "x": 50.9,
+                    "y": 0
+                },
+                "goal": {
+                    "x": 50.9,
+                    "y": 77.8
+                }
+            },
+            "incidentType": "shot",
+            "reversedPeriodTime": 14,
+            "reversedPeriodTimeSeconds": 812,
+            "periodTimeSeconds": 1888
+        },
+        {
+            "player": {
+                "name": "Andr\u00e9s G\u00f3mez",
+                "firstName": "Andres",
+                "lastName": "Gomez",
+                "slug": "andres-gomez",
+                "shortName": "A. G\u00f3mez",
+                "position": "M",
+                "jerseyNumber": "11",
+                "userCount": 7367,
+                "gender": "M",
+                "sofascoreId": "rs5j7e",
+                "id": 1160386,
+                "fieldTranslations": {
+                    "nameTranslation": {
+                        "ar": "\u0623\u0646\u062f\u0631\u064a\u0633 \u063a\u0648\u0645\u064a\u0632",
+                        "bn": "\u0986\u09a8\u09cd\u09a6\u09cd\u09b0\u09c7\u09b8 \u0997\u09cb\u09ae\u09c7\u099c",
+                        "hi": "\u090f\u0928\u094d\u0921\u094d\u0930\u0947\u0938 \u0917\u094b\u092e\u0947\u091c\u093c",
+                        "ru": "\u0410\u043d\u0434\u0440\u0435\u0441 \u0413\u043e\u043c\u0435\u0441"
+                    },
+                    "shortNameTranslation": {
+                        "ar": "\u0623. \u063a\u0648\u0645\u064a\u0632",
+                        "bn": "\u098f. \u0997\u09cb\u09ae\u09c7\u099c",
+                        "hi": "\u090f. \u0917\u094b\u092e\u0947\u091c\u093c",
+                        "ru": "\u0410. \u0413\u043e\u043c\u0435\u0441"
+                    }
+                }
+            },
+            "isHome": true,
+            "shotType": "miss",
+            "situation": "assisted",
+            "playerCoordinates": {
+                "x": 14.6,
+                "y": 70.3,
+                "z": 0
+            },
+            "bodyPart": "right-foot",
+            "goalMouthLocation": "high-right",
+            "goalMouthCoordinates": {
+                "x": 0,
+                "y": 35.1,
+                "z": 43.1
+            },
+            "xg": 0.018977090716362,
+            "xgot": 0,
+            "goalkeeper": {
+                "name": "Gabriel Braz\u00e3o",
+                "firstName": "Gabriel",
+                "lastName": "Brazao",
+                "slug": "gabriel-brazao",
+                "shortName": "G. Braz\u00e3o",
+                "position": "G",
+                "jerseyNumber": "77",
+                "userCount": 4001,
+                "gender": "M",
+                "sofascoreId": "ee5sw8",
+                "id": 905448,
+                "fieldTranslations": {
+                    "nameTranslation": {
+                        "ar": "\u063a\u0627\u0628\u0631\u064a\u064a\u0644 \u0628\u0631\u0627\u0632\u0627\u0648",
+                        "bn": "\u0997\u09cd\u09af\u09be\u09ac\u09cd\u09b0\u09bf\u09af\u09bc\u09c7\u09b2 \u09ac\u09cd\u09b0\u09be\u099c\u09be\u0993",
+                        "hi": "\u0917\u0947\u092c\u094d\u0930\u093f\u092f\u0932 \u092c\u094d\u0930\u093e\u091c\u093c\u093e\u0913",
+                        "ru": "\u0413\u0430\u0431\u0440\u0438\u044d\u043b\u044c \u0411\u0440\u0430\u0437\u0430\u043e"
+                    },
+                    "shortNameTranslation": {
+                        "ar": "\u063a. \u0628\u0631\u0627\u0632\u0627\u0648",
+                        "bn": "\u099c\u09bf. \u09ac\u09cd\u09b0\u09be\u099c\u09be\u0993",
+                        "hi": "\u091c\u0940. \u092c\u094d\u0930\u093e\u091c\u093c\u093e\u0913",
+                        "ru": "\u0413. \u0411\u0440\u0430\u0437\u0430\u043e"
+                    }
+                }
+            },
+            "id": 7992426,
+            "time": 70,
+            "timeSeconds": 4169,
+            "draw": {
+                "start": {
+                    "x": 70.3,
+                    "y": 14.6
+                },
+                "end": {
+                    "x": 64.9,
+                    "y": 0
+                },
+                "goal": {
+                    "x": 64.9,
+                    "y": 56.9
+                }
+            },
+            "incidentType": "shot",
+            "reversedPeriodTime": 21,
+            "reversedPeriodTimeSeconds": 1231,
+            "periodTimeSeconds": 1469
+        },
+        {
+            "player": {
+                "name": "Gabriel Barbosa",
+                "firstName": "Gabriel",
+                "lastName": "Barbosa",
+                "slug": "gabriel-barbosa",
+                "shortName": "G. Barbosa",
+                "position": "F",
+                "jerseyNumber": "9",
+                "userCount": 41671,
+                "gender": "M",
+                "sofascoreId": "Gabigol",
+                "id": 358554,
+                "fieldTranslations": {
+                    "nameTranslation": {
+                        "ar": "\u063a\u0627\u0628\u0631\u064a\u064a\u0644 \u0628\u0627\u0631\u0628\u0648\u0633\u0627",
+                        "bn": "\u0997\u09cd\u09af\u09be\u09ac\u09cd\u09b0\u09bf\u09af\u09bc\u09c7\u09b2 \u09ac\u09be\u09b0\u09ac\u09cb\u09b8\u09be",
+                        "hi": "\u0917\u0947\u092c\u094d\u0930\u093f\u092f\u0932 \u092c\u093e\u0930\u092c\u094b\u0938\u093e",
+                        "ru": "\u0413\u0430\u0431\u0440\u0438\u044d\u043b\u044c \u0411\u0430\u0440\u0431\u043e\u0441\u0430"
+                    },
+                    "shortNameTranslation": {
+                        "ar": "\u063a. \u0628\u0627\u0631\u0628\u0648\u0633\u0627",
+                        "bn": "\u099c\u09bf. \u09ac\u09be\u09b0\u09ac\u09cb\u09b8\u09be",
+                        "hi": "\u091c\u0940. \u092c\u093e\u0930\u092c\u094b\u0938\u093e",
+                        "ru": "\u0413. \u0411\u0430\u0440\u0431\u043e\u0441\u0430"
+                    }
+                }
+            },
+            "isHome": false,
+            "shotType": "goal",
+            "goalType": "regular",
+            "situation": "assisted",
+            "playerCoordinates": {
+                "x": 13.2,
+                "y": 43.5,
+                "z": 0
+            },
+            "bodyPart": "left-foot",
+            "goalMouthLocation": "low-right",
+            "goalMouthCoordinates": {
+                "x": 0,
+                "y": 46.3,
+                "z": 1.9
+            },
+            "xg": 0.2158934623003,
+            "xgot": 0.73934352397919,
+            "goalkeeper": {
+                "name": "L\u00e9o Jardim",
+                "firstName": "Leo",
+                "lastName": "Jardim",
+                "slug": "leo-jardim",
+                "shortName": "L. Jardim",
+                "position": "G",
+                "jerseyNumber": "1",
+                "userCount": 6674,
+                "gender": "M",
+                "sofascoreId": "leocjardim",
+                "id": 595598,
+                "fieldTranslations": {
+                    "nameTranslation": {
+                        "ar": "\u0644\u064a\u0648 \u062c\u0627\u0631\u062f\u064a\u0645",
+                        "bn": "\u09b2\u09bf\u0993 \u099c\u09be\u09b0\u09cd\u09a6\u09bf\u09ae",
+                        "hi": "\u0932\u093f\u092f\u094b \u091c\u093e\u0930\u094d\u0921\u093f\u092e",
+                        "ru": "\u041b\u0435\u043e \u0416\u0430\u0440\u0434\u0438\u043d"
+                    },
+                    "shortNameTranslation": {
+                        "ar": "\u0644. \u062c\u0627\u0631\u062f\u064a\u0645",
+                        "bn": "\u098f\u09b2. \u099c\u09be\u09b0\u09cd\u09a6\u09bf\u09ae",
+                        "hi": "\u090f\u0932. \u091c\u093e\u0930\u094d\u0921\u093f\u092e",
+                        "ru": "\u041b. \u0416\u0430\u0440\u0434\u0438\u043d"
+                    }
+                }
+            },
+            "id": 7992371,
+            "time": 68,
+            "timeSeconds": 4040,
+            "draw": {
+                "start": {
+                    "x": 43.5,
+                    "y": 13.2
+                },
+                "end": {
+                    "x": 53.7,
+                    "y": 0
+                },
+                "goal": {
+                    "x": 53.7,
+                    "y": 98.1
+                }
+            },
+            "incidentType": "shot",
+            "reversedPeriodTime": 23,
+            "reversedPeriodTimeSeconds": 1360,
+            "periodTimeSeconds": 1340
+        },
+        {
+            "player": {
+                "name": "Puma Rodr\u00edguez",
+                "firstName": "Jose Luis",
+                "lastName": "Rodriguez",
+                "slug": "puma-rodriguez",
+                "shortName": "P. Rodr\u00edguez",
+                "position": "D",
+                "jerseyNumber": "2",
+                "userCount": 3139,
+                "gender": "M",
+                "sofascoreId": "xnhpyt",
+                "id": 877591,
+                "fieldTranslations": {
+                    "nameTranslation": {
+                        "ar": "\u062e\u0648\u0633\u064a\u0647 \u0644\u0648\u064a\u0633 \u0631\u0648\u062f\u0631\u064a\u063a\u064a\u0632",
+                        "bn": "\u09b9\u09cb\u09b8\u09c7 \u09b2\u09c1\u0987\u09b8 \u09b0\u09a6\u09cd\u09b0\u09bf\u0997\u09c7\u099c",
+                        "hi": "\u091c\u094b\u0938 \u0932\u0941\u0907\u0938 \u0930\u094b\u0921\u094d\u0930\u093f\u0917\u094d\u091c\u093c",
+                        "ru": "\u041f\u0443\u043c\u0430 \u0420\u043e\u0434\u0440\u0438\u0433\u0435\u0441"
+                    },
+                    "shortNameTranslation": {
+                        "ar": "\u062e. \u0644. \u0631\u0648\u062f\u0631\u064a\u063a\u064a\u0632",
+                        "bn": "\u099c\u09c7. \u098f\u09b2. \u09b0\u09a6\u09cd\u09b0\u09bf\u0997\u09c7\u099c",
+                        "hi": "\u091c\u0947. \u090f\u0932. \u0930\u094b\u0921\u094d\u0930\u093f\u0917\u094d\u091c\u093c",
+                        "ru": "\u041f. \u0420\u043e\u0434\u0440\u0438\u0433\u0435\u0441"
+                    }
+                }
+            },
+            "isHome": true,
+            "shotType": "post",
+            "situation": "throw-in-set-piece",
+            "playerCoordinates": {
+                "x": 15.7,
+                "y": 41.3,
+                "z": 0
+            },
+            "bodyPart": "right-foot",
+            "goalMouthLocation": "left",
+            "goalMouthCoordinates": {
+                "x": 0,
+                "y": 55.6,
+                "z": 9.5
+            },
+            "xg": 0.047116685658693,
+            "xgot": 0,
+            "goalkeeper": {
+                "name": "Gabriel Braz\u00e3o",
+                "firstName": "Gabriel",
+                "lastName": "Brazao",
+                "slug": "gabriel-brazao",
+                "shortName": "G. Braz\u00e3o",
+                "position": "G",
+                "jerseyNumber": "77",
+                "userCount": 4001,
+                "gender": "M",
+                "sofascoreId": "ee5sw8",
+                "id": 905448,
+                "fieldTranslations": {
+                    "nameTranslation": {
+                        "ar": "\u063a\u0627\u0628\u0631\u064a\u064a\u0644 \u0628\u0631\u0627\u0632\u0627\u0648",
+                        "bn": "\u0997\u09cd\u09af\u09be\u09ac\u09cd\u09b0\u09bf\u09af\u09bc\u09c7\u09b2 \u09ac\u09cd\u09b0\u09be\u099c\u09be\u0993",
+                        "hi": "\u0917\u0947\u092c\u094d\u0930\u093f\u092f\u0932 \u092c\u094d\u0930\u093e\u091c\u093c\u093e\u0913",
+                        "ru": "\u0413\u0430\u0431\u0440\u0438\u044d\u043b\u044c \u0411\u0440\u0430\u0437\u0430\u043e"
+                    },
+                    "shortNameTranslation": {
+                        "ar": "\u063a. \u0628\u0631\u0627\u0632\u0627\u0648",
+                        "bn": "\u099c\u09bf. \u09ac\u09cd\u09b0\u09be\u099c\u09be\u0993",
+                        "hi": "\u091c\u0940. \u092c\u094d\u0930\u093e\u091c\u093c\u093e\u0913",
+                        "ru": "\u0413. \u0411\u0440\u0430\u0437\u0430\u043e"
+                    }
+                }
+            },
+            "id": 7992364,
+            "time": 67,
+            "timeSeconds": 3983,
+            "draw": {
+                "start": {
+                    "x": 41.3,
+                    "y": 15.7
+                },
+                "end": {
+                    "x": 44.4,
+                    "y": 0
+                },
+                "goal": {
+                    "x": 44.4,
+                    "y": 90.5
+                }
+            },
+            "incidentType": "shot",
+            "reversedPeriodTime": 24,
+            "reversedPeriodTimeSeconds": 1417,
+            "periodTimeSeconds": 1283
+        },
+        {
+            "player": {
+                "name": "Facundo Colidio",
+                "firstName": "",
+                "lastName": "",
+                "slug": "facundo-colidio",
+                "shortName": "F. Colidio",
+                "position": "F",
+                "jerseyNumber": "9",
+                "userCount": 3583,
+                "gender": "M",
+                "sofascoreId": "ekwriv",
+                "id": 927308,
+                "fieldTranslations": {
+                    "nameTranslation": {
+                        "ar": "\u0641\u0627\u0628\u0631\u064a\u0632\u064a",
+                        "ru": "\u0424\u0430\u043a\u0443\u043d\u0434\u043e \u041a\u043e\u043b\u0438\u0434\u0438\u043e"
+                    },
+                    "shortNameTranslation": {
+                        "ar": "\u0641\u0627\u0628\u0631\u064a\u0632\u064a",
+                        "ru": "\u0424. \u041a\u043e\u043b\u0438\u0434\u0438\u043e"
+                    }
+                }
+            },
+            "isHome": true,
+            "shotType": "block",
+            "situation": "assisted",
+            "playerCoordinates": {
+                "x": 15.4,
+                "y": 40.6,
+                "z": 0
+            },
+            "bodyPart": "right-foot",
+            "goalMouthLocation": "low-left",
+            "goalMouthCoordinates": {
+                "x": 0,
+                "y": 54.7,
+                "z": 19
+            },
+            "blockCoordinates": {
+                "x": 13.6,
+                "y": 41.1,
+                "z": 0
+            },
+            "xg": 0.095812909305096,
+            "xgot": 0,
+            "goalkeeper": {
+                "name": "Gabriel Braz\u00e3o",
+                "firstName": "Gabriel",
+                "lastName": "Brazao",
+                "slug": "gabriel-brazao",
+                "shortName": "G. Braz\u00e3o",
+                "position": "G",
+                "jerseyNumber": "77",
+                "userCount": 4001,
+                "gender": "M",
+                "sofascoreId": "ee5sw8",
+                "id": 905448,
+                "fieldTranslations": {
+                    "nameTranslation": {
+                        "ar": "\u063a\u0627\u0628\u0631\u064a\u064a\u0644 \u0628\u0631\u0627\u0632\u0627\u0648",
+                        "bn": "\u0997\u09cd\u09af\u09be\u09ac\u09cd\u09b0\u09bf\u09af\u09bc\u09c7\u09b2 \u09ac\u09cd\u09b0\u09be\u099c\u09be\u0993",
+                        "hi": "\u0917\u0947\u092c\u094d\u0930\u093f\u092f\u0932 \u092c\u094d\u0930\u093e\u091c\u093c\u093e\u0913",
+                        "ru": "\u0413\u0430\u0431\u0440\u0438\u044d\u043b\u044c \u0411\u0440\u0430\u0437\u0430\u043e"
+                    },
+                    "shortNameTranslation": {
+                        "ar": "\u063a. \u0628\u0631\u0627\u0632\u0627\u0648",
+                        "bn": "\u099c\u09bf. \u09ac\u09cd\u09b0\u09be\u099c\u09be\u0993",
+                        "hi": "\u091c\u0940. \u092c\u094d\u0930\u093e\u091c\u093c\u093e\u0913",
+                        "ru": "\u0413. \u0411\u0440\u0430\u0437\u0430\u043e"
+                    }
+                }
+            },
+            "id": 7992322,
+            "time": 59,
+            "timeSeconds": 3497,
+            "draw": {
+                "start": {
+                    "x": 40.6,
+                    "y": 15.4
+                },
+                "block": {
+                    "x": 41.1,
+                    "y": 13.6
+                },
+                "end": {
+                    "x": 45.3,
+                    "y": 0
+                },
+                "goal": {
+                    "x": 45.3,
+                    "y": 81
+                }
+            },
+            "incidentType": "shot",
+            "reversedPeriodTime": 32,
+            "reversedPeriodTimeSeconds": 1903,
+            "periodTimeSeconds": 797
+        },
+        {
+            "player": {
+                "name": "Neymar",
+                "firstName": "Neymar",
+                "lastName": "Neymar",
+                "slug": "neymar",
+                "shortName": "Neymar",
+                "position": "F",
+                "jerseyNumber": "10",
+                "userCount": 1493926,
+                "gender": "M",
+                "sofascoreId": "Neymar",
+                "id": 124712,
+                "fieldTranslations": {
+                    "nameTranslation": {
+                        "ar": "\u0646\u064a\u0645\u0627\u0631",
+                        "bn": "\u09a8\u09c7\u0987\u09ae\u09be\u09b0",
+                        "hi": "\u0928\u0947\u092e\u093e\u0930",
+                        "ru": "\u041d\u0435\u0439\u043c\u0430\u0440"
+                    },
+                    "shortNameTranslation": {
+                        "ar": "\u0646\u064a\u0645\u0627\u0631",
+                        "bn": "\u09a8\u09c7\u0987\u09ae\u09be\u09b0",
+                        "hi": "\u0928\u0947\u092e\u093e\u0930",
+                        "ru": "\u041d\u0435\u0439\u043c\u0430\u0440"
+                    }
+                }
+            },
+            "isHome": false,
+            "shotType": "save",
+            "situation": "assisted",
+            "playerCoordinates": {
+                "x": 13.1,
+                "y": 46.3,
+                "z": 0
+            },
+            "bodyPart": "head",
+            "goalMouthLocation": "high-centre",
+            "goalMouthCoordinates": {
+                "x": 0,
+                "y": 50,
+                "z": 29.1
+            },
+            "blockCoordinates": {
+                "x": 0.90000000000001,
+                "y": 50,
+                "z": 0
+            },
+            "xg": 0.021966695785522,
+            "xgot": 0.009282486513257,
+            "goalkeeper": {
+                "name": "L\u00e9o Jardim",
+                "firstName": "Leo",
+                "lastName": "Jardim",
+                "slug": "leo-jardim",
+                "shortName": "L. Jardim",
+                "position": "G",
+                "jerseyNumber": "1",
+                "userCount": 6674,
+                "gender": "M",
+                "sofascoreId": "leocjardim",
+                "id": 595598,
+                "fieldTranslations": {
+                    "nameTranslation": {
+                        "ar": "\u0644\u064a\u0648 \u062c\u0627\u0631\u062f\u064a\u0645",
+                        "bn": "\u09b2\u09bf\u0993 \u099c\u09be\u09b0\u09cd\u09a6\u09bf\u09ae",
+                        "hi": "\u0932\u093f\u092f\u094b \u091c\u093e\u0930\u094d\u0921\u093f\u092e",
+                        "ru": "\u041b\u0435\u043e \u0416\u0430\u0440\u0434\u0438\u043d"
+                    },
+                    "shortNameTranslation": {
+                        "ar": "\u0644. \u062c\u0627\u0631\u062f\u064a\u0645",
+                        "bn": "\u098f\u09b2. \u099c\u09be\u09b0\u09cd\u09a6\u09bf\u09ae",
+                        "hi": "\u090f\u0932. \u091c\u093e\u0930\u094d\u0921\u093f\u092e",
+                        "ru": "\u041b. \u0416\u0430\u0440\u0434\u0438\u043d"
+                    }
+                }
+            },
+            "id": 7992307,
+            "time": 56,
+            "timeSeconds": 3355,
+            "draw": {
+                "start": {
+                    "x": 46.3,
+                    "y": 13.1
+                },
+                "block": {
+                    "x": 50,
+                    "y": 0.90000000000001
+                },
+                "end": {
+                    "x": 50,
+                    "y": 0
+                },
+                "goal": {
+                    "x": 50,
+                    "y": 70.9
+                }
+            },
+            "incidentType": "shot",
+            "reversedPeriodTime": 35,
+            "reversedPeriodTimeSeconds": 2045,
+            "periodTimeSeconds": 655
+        },
+        {
+            "player": {
+                "name": "Robert Renan",
+                "firstName": "Robert Renan",
+                "slug": "robert-renan",
+                "shortName": "R. Renan",
+                "position": "D",
+                "jerseyNumber": "30",
+                "userCount": 3879,
+                "gender": "M",
+                "sofascoreId": "wrxw95",
+                "id": 1191278,
+                "fieldTranslations": {
+                    "nameTranslation": {
+                        "ar": "\u0631\u0648\u0628\u0631\u062a \u0631\u064a\u0646\u0627\u0646",
+                        "bn": "\u09b0\u09ac\u09be\u09b0\u09cd\u099f \u09b0\u09c7\u09a8\u09be\u09a8",
+                        "hi": "\u0930\u0949\u092c\u0930\u094d\u091f \u0930\u0947\u0928\u0928",
+                        "ru": "\u0420\u043e\u0431\u0435\u0440\u0442 \u0420\u0435\u043d\u0430\u043d"
+                    },
+                    "shortNameTranslation": {
+                        "ar": "\u0631. \u0631\u064a\u0646\u0627\u0646",
+                        "bn": "\u09b0\u09ac\u09be\u09b0\u09cd\u099f \u09b0\u09c7\u09a8\u09be\u09a8",
+                        "hi": "\u0930\u0949\u092c\u0930\u094d\u091f \u0930\u0947\u0928\u0928",
+                        "ru": "\u0420. \u0420\u0435\u043d\u0430\u043d"
+                    }
+                }
+            },
+            "isHome": true,
+            "shotType": "save",
+            "situation": "corner",
+            "playerCoordinates": {
+                "x": 3.5,
+                "y": 60.5,
+                "z": 0
+            },
+            "bodyPart": "head",
+            "goalMouthLocation": "high-centre",
+            "goalMouthCoordinates": {
+                "x": 0,
+                "y": 49.7,
+                "z": 32.3
+            },
+            "blockCoordinates": {
+                "x": 0.2,
+                "y": 52.5,
+                "z": 0
+            },
+            "xg": 0.053754083812237,
+            "xgot": 0.085086591541767,
+            "goalkeeper": {
+                "name": "Gabriel Braz\u00e3o",
+                "firstName": "Gabriel",
+                "lastName": "Brazao",
+                "slug": "gabriel-brazao",
+                "shortName": "G. Braz\u00e3o",
+                "position": "G",
+                "jerseyNumber": "77",
+                "userCount": 4001,
+                "gender": "M",
+                "sofascoreId": "ee5sw8",
+                "id": 905448,
+                "fieldTranslations": {
+                    "nameTranslation": {
+                        "ar": "\u063a\u0627\u0628\u0631\u064a\u064a\u0644 \u0628\u0631\u0627\u0632\u0627\u0648",
+                        "bn": "\u0997\u09cd\u09af\u09be\u09ac\u09cd\u09b0\u09bf\u09af\u09bc\u09c7\u09b2 \u09ac\u09cd\u09b0\u09be\u099c\u09be\u0993",
+                        "hi": "\u0917\u0947\u092c\u094d\u0930\u093f\u092f\u0932 \u092c\u094d\u0930\u093e\u091c\u093c\u093e\u0913",
+                        "ru": "\u0413\u0430\u0431\u0440\u0438\u044d\u043b\u044c \u0411\u0440\u0430\u0437\u0430\u043e"
+                    },
+                    "shortNameTranslation": {
+                        "ar": "\u063a. \u0628\u0631\u0627\u0632\u0627\u0648",
+                        "bn": "\u099c\u09bf. \u09ac\u09cd\u09b0\u09be\u099c\u09be\u0993",
+                        "hi": "\u091c\u0940. \u092c\u094d\u0930\u093e\u091c\u093c\u093e\u0913",
+                        "ru": "\u0413. \u0411\u0440\u0430\u0437\u0430\u043e"
+                    }
+                }
+            },
+            "id": 7992278,
+            "time": 50,
+            "timeSeconds": 2984,
+            "draw": {
+                "start": {
+                    "x": 60.5,
+                    "y": 3.5
+                },
+                "block": {
+                    "x": 52.5,
+                    "y": 0.2
+                },
+                "end": {
+                    "x": 50.3,
+                    "y": 0
+                },
+                "goal": {
+                    "x": 50.3,
+                    "y": 67.7
+                }
+            },
+            "incidentType": "shot",
+            "reversedPeriodTime": 41,
+            "reversedPeriodTimeSeconds": 2416,
+            "periodTimeSeconds": 284
+        },
+        {
+            "player": {
+                "name": "Tch\u00ea Tch\u00ea",
+                "firstName": "Danilo",
+                "lastName": "Tche Tche",
+                "slug": "tche-tche",
+                "shortName": "Tch\u00ea Tch\u00ea",
+                "position": "M",
+                "jerseyNumber": "3",
+                "userCount": 2907,
+                "gender": "M",
+                "sofascoreId": "weuq9k",
+                "id": 840398,
+                "fieldTranslations": {
+                    "nameTranslation": {
+                        "ar": "\u062a\u0634\u064a \u062a\u0634\u064a",
+                        "bn": "\u099b\u09c7 \u099b\u09c7",
+                        "hi": "\u0924\u094d\u091a\u0947 \u0924\u094d\u091a\u0947",
+                        "ru": "\u0422\u0447\u0435 \u0422\u0447\u0435"
+                    },
+                    "shortNameTranslation": {
+                        "ar": "\u062a\u0634\u064a \u062a\u0634\u064a",
+                        "bn": "\u099b\u09c7 \u099b\u09c7",
+                        "hi": "\u0924\u094d\u091a\u0947 \u0924\u094d\u091a\u0947",
+                        "ru": "\u0422. \u0422\u0447\u0435"
+                    }
+                }
+            },
+            "isHome": true,
+            "shotType": "miss",
+            "situation": "assisted",
+            "playerCoordinates": {
+                "x": 10.1,
+                "y": 51.5,
+                "z": 0
+            },
+            "bodyPart": "left-foot",
+            "goalMouthLocation": "high",
+            "goalMouthCoordinates": {
+                "x": 0,
+                "y": 55.5,
+                "z": 91.7
+            },
+            "xg": 0.16522881388664,
+            "xgot": 0,
+            "goalkeeper": {
+                "name": "Gabriel Braz\u00e3o",
+                "firstName": "Gabriel",
+                "lastName": "Brazao",
+                "slug": "gabriel-brazao",
+                "shortName": "G. Braz\u00e3o",
+                "position": "G",
+                "jerseyNumber": "77",
+                "userCount": 4001,
+                "gender": "M",
+                "sofascoreId": "ee5sw8",
+                "id": 905448,
+                "fieldTranslations": {
+                    "nameTranslation": {
+                        "ar": "\u063a\u0627\u0628\u0631\u064a\u064a\u0644 \u0628\u0631\u0627\u0632\u0627\u0648",
+                        "bn": "\u0997\u09cd\u09af\u09be\u09ac\u09cd\u09b0\u09bf\u09af\u09bc\u09c7\u09b2 \u09ac\u09cd\u09b0\u09be\u099c\u09be\u0993",
+                        "hi": "\u0917\u0947\u092c\u094d\u0930\u093f\u092f\u0932 \u092c\u094d\u0930\u093e\u091c\u093c\u093e\u0913",
+                        "ru": "\u0413\u0430\u0431\u0440\u0438\u044d\u043b\u044c \u0411\u0440\u0430\u0437\u0430\u043e"
+                    },
+                    "shortNameTranslation": {
+                        "ar": "\u063a. \u0628\u0631\u0627\u0632\u0627\u0648",
+                        "bn": "\u099c\u09bf. \u09ac\u09cd\u09b0\u09be\u099c\u09be\u0993",
+                        "hi": "\u091c\u0940. \u092c\u094d\u0930\u093e\u091c\u093c\u093e\u0913",
+                        "ru": "\u0413. \u0411\u0440\u0430\u0437\u0430\u043e"
+                    }
+                }
+            },
+            "id": 7992191,
+            "time": 48,
+            "timeSeconds": 2824,
+            "draw": {
+                "start": {
+                    "x": 51.5,
+                    "y": 10.1
+                },
+                "end": {
+                    "x": 44.5,
+                    "y": 0
+                },
+                "goal": {
+                    "x": 44.5,
+                    "y": 8.3
+                }
+            },
+            "incidentType": "shot",
+            "reversedPeriodTime": 43,
+            "reversedPeriodTimeSeconds": 2576,
+            "periodTimeSeconds": 124
+        },
+        {
+            "player": {
+                "name": "Tch\u00ea Tch\u00ea",
+                "firstName": "Danilo",
+                "lastName": "Tche Tche",
+                "slug": "tche-tche",
+                "shortName": "Tch\u00ea Tch\u00ea",
+                "position": "M",
+                "jerseyNumber": "3",
+                "userCount": 2907,
+                "gender": "M",
+                "sofascoreId": "weuq9k",
+                "id": 840398,
+                "fieldTranslations": {
+                    "nameTranslation": {
+                        "ar": "\u062a\u0634\u064a \u062a\u0634\u064a",
+                        "bn": "\u099b\u09c7 \u099b\u09c7",
+                        "hi": "\u0924\u094d\u091a\u0947 \u0924\u094d\u091a\u0947",
+                        "ru": "\u0422\u0447\u0435 \u0422\u0447\u0435"
+                    },
+                    "shortNameTranslation": {
+                        "ar": "\u062a\u0634\u064a \u062a\u0634\u064a",
+                        "bn": "\u099b\u09c7 \u099b\u09c7",
+                        "hi": "\u0924\u094d\u091a\u0947 \u0924\u094d\u091a\u0947",
+                        "ru": "\u0422. \u0422\u0447\u0435"
+                    }
+                }
+            },
+            "isHome": true,
+            "shotType": "block",
+            "situation": "set-piece",
+            "playerCoordinates": {
+                "x": 25.7,
+                "y": 64,
+                "z": 0
+            },
+            "bodyPart": "right-foot",
+            "goalMouthLocation": "low-right",
+            "goalMouthCoordinates": {
+                "x": 0,
+                "y": 46.7,
+                "z": 18.1
+            },
+            "blockCoordinates": {
+                "x": 22.4,
+                "y": 62.5,
+                "z": 0
+            },
+            "xg": 0.013724339194596,
+            "xgot": 0,
+            "goalkeeper": {
+                "name": "Gabriel Braz\u00e3o",
+                "firstName": "Gabriel",
+                "lastName": "Brazao",
+                "slug": "gabriel-brazao",
+                "shortName": "G. Braz\u00e3o",
+                "position": "G",
+                "jerseyNumber": "77",
+                "userCount": 4001,
+                "gender": "M",
+                "sofascoreId": "ee5sw8",
+                "id": 905448,
+                "fieldTranslations": {
+                    "nameTranslation": {
+                        "ar": "\u063a\u0627\u0628\u0631\u064a\u064a\u0644 \u0628\u0631\u0627\u0632\u0627\u0648",
+                        "bn": "\u0997\u09cd\u09af\u09be\u09ac\u09cd\u09b0\u09bf\u09af\u09bc\u09c7\u09b2 \u09ac\u09cd\u09b0\u09be\u099c\u09be\u0993",
+                        "hi": "\u0917\u0947\u092c\u094d\u0930\u093f\u092f\u0932 \u092c\u094d\u0930\u093e\u091c\u093c\u093e\u0913",
+                        "ru": "\u0413\u0430\u0431\u0440\u0438\u044d\u043b\u044c \u0411\u0440\u0430\u0437\u0430\u043e"
+                    },
+                    "shortNameTranslation": {
+                        "ar": "\u063a. \u0628\u0631\u0627\u0632\u0627\u0648",
+                        "bn": "\u099c\u09bf. \u09ac\u09cd\u09b0\u09be\u099c\u09be\u0993",
+                        "hi": "\u091c\u0940. \u092c\u094d\u0930\u093e\u091c\u093c\u093e\u0913",
+                        "ru": "\u0413. \u0411\u0440\u0430\u0437\u0430\u043e"
+                    }
+                }
+            },
+            "id": 7991950,
+            "time": 45,
+            "addedTime": 4,
+            "timeSeconds": 2917,
+            "draw": {
+                "start": {
+                    "x": 64,
+                    "y": 25.7
+                },
+                "block": {
+                    "x": 62.5,
+                    "y": 22.4
+                },
+                "end": {
+                    "x": 53.3,
+                    "y": 0
+                },
+                "goal": {
+                    "x": 53.3,
+                    "y": 81.9
+                }
+            },
+            "incidentType": "shot",
+            "reversedPeriodTime": 1,
+            "reversedPeriodTimeSeconds": 2483,
+            "periodTimeSeconds": 217
+        },
+        {
+            "player": {
+                "name": "Gabriel Barbosa",
+                "firstName": "Gabriel",
+                "lastName": "Barbosa",
+                "slug": "gabriel-barbosa",
+                "shortName": "G. Barbosa",
+                "position": "F",
+                "jerseyNumber": "9",
+                "userCount": 41671,
+                "gender": "M",
+                "sofascoreId": "Gabigol",
+                "id": 358554,
+                "fieldTranslations": {
+                    "nameTranslation": {
+                        "ar": "\u063a\u0627\u0628\u0631\u064a\u064a\u0644 \u0628\u0627\u0631\u0628\u0648\u0633\u0627",
+                        "bn": "\u0997\u09cd\u09af\u09be\u09ac\u09cd\u09b0\u09bf\u09af\u09bc\u09c7\u09b2 \u09ac\u09be\u09b0\u09ac\u09cb\u09b8\u09be",
+                        "hi": "\u0917\u0947\u092c\u094d\u0930\u093f\u092f\u0932 \u092c\u093e\u0930\u092c\u094b\u0938\u093e",
+                        "ru": "\u0413\u0430\u0431\u0440\u0438\u044d\u043b\u044c \u0411\u0430\u0440\u0431\u043e\u0441\u0430"
+                    },
+                    "shortNameTranslation": {
+                        "ar": "\u063a. \u0628\u0627\u0631\u0628\u0648\u0633\u0627",
+                        "bn": "\u099c\u09bf. \u09ac\u09be\u09b0\u09ac\u09cb\u09b8\u09be",
+                        "hi": "\u091c\u0940. \u092c\u093e\u0930\u092c\u094b\u0938\u093e",
+                        "ru": "\u0413. \u0411\u0430\u0440\u0431\u043e\u0441\u0430"
+                    }
+                }
+            },
+            "isHome": false,
+            "shotType": "miss",
+            "situation": "assisted",
+            "playerCoordinates": {
+                "x": 5.1,
+                "y": 44.4,
+                "z": 0
+            },
+            "bodyPart": "head",
+            "goalMouthLocation": "right",
+            "goalMouthCoordinates": {
+                "x": 0,
+                "y": 11.9,
+                "z": 4.2
+            },
+            "xg": 0.52131050825119,
+            "xgot": 0,
+            "goalkeeper": {
+                "name": "L\u00e9o Jardim",
+                "firstName": "Leo",
+                "lastName": "Jardim",
+                "slug": "leo-jardim",
+                "shortName": "L. Jardim",
+                "position": "G",
+                "jerseyNumber": "1",
+                "userCount": 6674,
+                "gender": "M",
+                "sofascoreId": "leocjardim",
+                "id": 595598,
+                "fieldTranslations": {
+                    "nameTranslation": {
+                        "ar": "\u0644\u064a\u0648 \u062c\u0627\u0631\u062f\u064a\u0645",
+                        "bn": "\u09b2\u09bf\u0993 \u099c\u09be\u09b0\u09cd\u09a6\u09bf\u09ae",
+                        "hi": "\u0932\u093f\u092f\u094b \u091c\u093e\u0930\u094d\u0921\u093f\u092e",
+                        "ru": "\u041b\u0435\u043e \u0416\u0430\u0440\u0434\u0438\u043d"
+                    },
+                    "shortNameTranslation": {
+                        "ar": "\u0644. \u062c\u0627\u0631\u062f\u064a\u0645",
+                        "bn": "\u098f\u09b2. \u099c\u09be\u09b0\u09cd\u09a6\u09bf\u09ae",
+                        "hi": "\u090f\u0932. \u091c\u093e\u0930\u094d\u0921\u093f\u092e",
+                        "ru": "\u041b. \u0416\u0430\u0440\u0434\u0438\u043d"
+                    }
+                }
+            },
+            "id": 7991932,
+            "time": 45,
+            "addedTime": 2,
+            "timeSeconds": 2814,
+            "draw": {
+                "start": {
+                    "x": 44.4,
+                    "y": 5.1
+                },
+                "end": {
+                    "x": 88.1,
+                    "y": 0
+                },
+                "goal": {
+                    "x": 88.1,
+                    "y": 95.8
+                }
+            },
+            "incidentType": "shot",
+            "reversedPeriodTime": 1,
+            "reversedPeriodTimeSeconds": 2586,
+            "periodTimeSeconds": 114
+        },
+        {
+            "player": {
+                "name": "Gustavo Caballero",
+                "firstName": "Gustavo",
+                "lastName": "Caballero",
+                "slug": "gustavo-caballero",
+                "shortName": "G. Caballero",
+                "position": "M",
+                "jerseyNumber": "17",
+                "userCount": 1757,
+                "gender": "M",
+                "sofascoreId": "snxzw5",
+                "id": 988656,
+                "fieldTranslations": {
+                    "nameTranslation": {
+                        "ar": "\u063a\u0648\u0633\u062a\u0627\u0641\u0648 \u0643\u0627\u0628\u0627\u0644\u064a\u0631\u0648",
+                        "ru": "\u0413\u0443\u0441\u0442\u0430\u0432\u043e \u041a\u0430\u0431\u0430\u043b\u044c\u0435\u0440\u043e"
+                    },
+                    "shortNameTranslation": {
+                        "ar": "\u063a. \u0643\u0627\u0628\u0627\u0644\u064a\u0631\u0648",
+                        "ru": "\u0413. \u041a\u0430\u0431\u0430\u043b\u044c\u0435\u0440\u043e"
+                    }
+                }
+            },
+            "isHome": false,
+            "shotType": "post",
+            "situation": "corner",
+            "playerCoordinates": {
+                "x": 18.4,
+                "y": 46.2,
+                "z": 0
+            },
+            "bodyPart": "head",
+            "goalMouthLocation": "high",
+            "goalMouthCoordinates": {
+                "x": 0,
+                "y": 47.9,
+                "z": 39.9
+            },
+            "xg": 0.038616489619017,
+            "xgot": 0,
+            "goalkeeper": {
+                "name": "L\u00e9o Jardim",
+                "firstName": "Leo",
+                "lastName": "Jardim",
+                "slug": "leo-jardim",
+                "shortName": "L. Jardim",
+                "position": "G",
+                "jerseyNumber": "1",
+                "userCount": 6674,
+                "gender": "M",
+                "sofascoreId": "leocjardim",
+                "id": 595598,
+                "fieldTranslations": {
+                    "nameTranslation": {
+                        "ar": "\u0644\u064a\u0648 \u062c\u0627\u0631\u062f\u064a\u0645",
+                        "bn": "\u09b2\u09bf\u0993 \u099c\u09be\u09b0\u09cd\u09a6\u09bf\u09ae",
+                        "hi": "\u0932\u093f\u092f\u094b \u091c\u093e\u0930\u094d\u0921\u093f\u092e",
+                        "ru": "\u041b\u0435\u043e \u0416\u0430\u0440\u0434\u0438\u043d"
+                    },
+                    "shortNameTranslation": {
+                        "ar": "\u0644. \u062c\u0627\u0631\u062f\u064a\u0645",
+                        "bn": "\u098f\u09b2. \u099c\u09be\u09b0\u09cd\u09a6\u09bf\u09ae",
+                        "hi": "\u090f\u0932. \u091c\u093e\u0930\u094d\u0921\u093f\u092e",
+                        "ru": "\u041b. \u0416\u0430\u0440\u0434\u0438\u043d"
+                    }
+                }
+            },
+            "id": 7991908,
+            "time": 44,
+            "timeSeconds": 2618,
+            "draw": {
+                "start": {
+                    "x": 46.2,
+                    "y": 18.4
+                },
+                "end": {
+                    "x": 52.1,
+                    "y": 0
+                },
+                "goal": {
+                    "x": 52.1,
+                    "y": 60.1
+                }
+            },
+            "incidentType": "shot",
+            "reversedPeriodTime": 2,
+            "reversedPeriodTimeSeconds": 82,
+            "periodTimeSeconds": 2618
+        },
+        {
+            "player": {
+                "name": "Claudio Spinelli",
+                "slug": "claudio-spinelli",
+                "shortName": "C. Spinelli",
+                "position": "F",
+                "jerseyNumber": "77",
+                "userCount": 3658,
+                "gender": "M",
+                "sofascoreId": "k88xcj",
+                "id": 861297,
+                "fieldTranslations": {
+                    "nameTranslation": {
+                        "ar": "\u0643\u0644\u0648\u062f\u064a\u0648 \u0633\u0628\u064a\u0646\u064a\u0644\u0644\u064a",
+                        "ru": "\u041a\u043b\u0430\u0443\u0434\u0438\u043e \u0421\u043f\u0438\u043d\u0435\u043b\u043b\u0438"
+                    },
+                    "shortNameTranslation": {
+                        "ar": "\u0643. \u0633\u0628\u064a\u0646\u064a\u0644\u0644\u064a",
+                        "ru": "\u041a. \u0421\u043f\u0438\u043d\u0435\u043b\u043b\u0438"
+                    }
+                }
+            },
+            "isHome": true,
+            "shotType": "save",
+            "situation": "corner",
+            "playerCoordinates": {
+                "x": 9.5,
+                "y": 53.4,
+                "z": 0
+            },
+            "bodyPart": "head",
+            "goalMouthLocation": "low-centre",
+            "goalMouthCoordinates": {
+                "x": 0,
+                "y": 51,
+                "z": 14.6
+            },
+            "blockCoordinates": {
+                "x": 0.099999999999994,
+                "y": 51.4,
+                "z": 0
+            },
+            "xg": 0.041522826999426,
+            "xgot": 0.0834726318717,
+            "goalkeeper": {
+                "name": "Gabriel Braz\u00e3o",
+                "firstName": "Gabriel",
+                "lastName": "Brazao",
+                "slug": "gabriel-brazao",
+                "shortName": "G. Braz\u00e3o",
+                "position": "G",
+                "jerseyNumber": "77",
+                "userCount": 4001,
+                "gender": "M",
+                "sofascoreId": "ee5sw8",
+                "id": 905448,
+                "fieldTranslations": {
+                    "nameTranslation": {
+                        "ar": "\u063a\u0627\u0628\u0631\u064a\u064a\u0644 \u0628\u0631\u0627\u0632\u0627\u0648",
+                        "bn": "\u0997\u09cd\u09af\u09be\u09ac\u09cd\u09b0\u09bf\u09af\u09bc\u09c7\u09b2 \u09ac\u09cd\u09b0\u09be\u099c\u09be\u0993",
+                        "hi": "\u0917\u0947\u092c\u094d\u0930\u093f\u092f\u0932 \u092c\u094d\u0930\u093e\u091c\u093c\u093e\u0913",
+                        "ru": "\u0413\u0430\u0431\u0440\u0438\u044d\u043b\u044c \u0411\u0440\u0430\u0437\u0430\u043e"
+                    },
+                    "shortNameTranslation": {
+                        "ar": "\u063a. \u0628\u0631\u0627\u0632\u0627\u0648",
+                        "bn": "\u099c\u09bf. \u09ac\u09cd\u09b0\u09be\u099c\u09be\u0993",
+                        "hi": "\u091c\u0940. \u092c\u094d\u0930\u093e\u091c\u093c\u093e\u0913",
+                        "ru": "\u0413. \u0411\u0440\u0430\u0437\u0430\u043e"
+                    }
+                }
+            },
+            "id": 7991788,
+            "time": 36,
+            "timeSeconds": 2147,
+            "draw": {
+                "start": {
+                    "x": 53.4,
+                    "y": 9.5
+                },
+                "block": {
+                    "x": 51.4,
+                    "y": 0.099999999999994
+                },
+                "end": {
+                    "x": 49,
+                    "y": 0
+                },
+                "goal": {
+                    "x": 49,
+                    "y": 85.4
+                }
+            },
+            "incidentType": "shot",
+            "reversedPeriodTime": 10,
+            "reversedPeriodTimeSeconds": 553,
+            "periodTimeSeconds": 2147
+        },
+        {
+            "player": {
+                "name": "Lucas Piton",
+                "firstName": "Lucas",
+                "lastName": "Piton",
+                "slug": "lucas-piton",
+                "shortName": "L. Piton",
+                "position": "D",
+                "jerseyNumber": "6",
+                "userCount": 4001,
+                "gender": "M",
+                "sofascoreId": "p99p99",
+                "id": 982174,
+                "fieldTranslations": {
+                    "nameTranslation": {
+                        "ar": "\u0644\u0648\u0643\u0627\u0633 \u0628\u064a\u062a\u0648\u0646",
+                        "bn": "\u09b2\u09c1\u0995\u09be\u09b8 \u09aa\u09bf\u099f\u09a8",
+                        "hi": "\u0932\u0941\u0915\u093e\u0938 \u092a\u093f\u091f\u094b\u0928",
+                        "ru": "\u041b\u0443\u043a\u0430\u0441 \u041f\u0438\u0442\u043e\u043d"
+                    },
+                    "shortNameTranslation": {
+                        "ar": "\u0644. \u0628\u064a\u062a\u0648\u0646",
+                        "bn": "\u098f\u09b2. \u09aa\u09bf\u099f\u09a8",
+                        "hi": "\u090f\u0932. \u092a\u093f\u091f\u094b\u0928",
+                        "ru": "\u041b. \u041f\u0438\u0442\u043e\u043d"
+                    }
+                }
+            },
+            "isHome": true,
+            "shotType": "save",
+            "situation": "assisted",
+            "playerCoordinates": {
+                "x": 7.6,
+                "y": 30.7,
+                "z": 0
+            },
+            "bodyPart": "left-foot",
+            "goalMouthLocation": "low-centre",
+            "goalMouthCoordinates": {
+                "x": 0,
+                "y": 51.8,
+                "z": 19
+            },
+            "blockCoordinates": {
+                "x": 1,
+                "y": 45.5,
+                "z": 0
+            },
+            "xg": 0.10638791322708,
+            "xgot": 0.089795500040054,
+            "goalkeeper": {
+                "name": "Gabriel Braz\u00e3o",
+                "firstName": "Gabriel",
+                "lastName": "Brazao",
+                "slug": "gabriel-brazao",
+                "shortName": "G. Braz\u00e3o",
+                "position": "G",
+                "jerseyNumber": "77",
+                "userCount": 4001,
+                "gender": "M",
+                "sofascoreId": "ee5sw8",
+                "id": 905448,
+                "fieldTranslations": {
+                    "nameTranslation": {
+                        "ar": "\u063a\u0627\u0628\u0631\u064a\u064a\u0644 \u0628\u0631\u0627\u0632\u0627\u0648",
+                        "bn": "\u0997\u09cd\u09af\u09be\u09ac\u09cd\u09b0\u09bf\u09af\u09bc\u09c7\u09b2 \u09ac\u09cd\u09b0\u09be\u099c\u09be\u0993",
+                        "hi": "\u0917\u0947\u092c\u094d\u0930\u093f\u092f\u0932 \u092c\u094d\u0930\u093e\u091c\u093c\u093e\u0913",
+                        "ru": "\u0413\u0430\u0431\u0440\u0438\u044d\u043b\u044c \u0411\u0440\u0430\u0437\u0430\u043e"
+                    },
+                    "shortNameTranslation": {
+                        "ar": "\u063a. \u0628\u0631\u0627\u0632\u0627\u0648",
+                        "bn": "\u099c\u09bf. \u09ac\u09cd\u09b0\u09be\u099c\u09be\u0993",
+                        "hi": "\u091c\u0940. \u092c\u094d\u0930\u093e\u091c\u093c\u093e\u0913",
+                        "ru": "\u0413. \u0411\u0440\u0430\u0437\u0430\u043e"
+                    }
+                }
+            },
+            "id": 7991769,
+            "time": 36,
+            "timeSeconds": 2105,
+            "draw": {
+                "start": {
+                    "x": 30.7,
+                    "y": 7.6
+                },
+                "block": {
+                    "x": 45.5,
+                    "y": 1
+                },
+                "end": {
+                    "x": 48.2,
+                    "y": 0
+                },
+                "goal": {
+                    "x": 48.2,
+                    "y": 81
+                }
+            },
+            "incidentType": "shot",
+            "reversedPeriodTime": 10,
+            "reversedPeriodTimeSeconds": 595,
+            "periodTimeSeconds": 2105
+        },
+        {
+            "player": {
+                "name": "Neymar",
+                "firstName": "Neymar",
+                "lastName": "Neymar",
+                "slug": "neymar",
+                "shortName": "Neymar",
+                "position": "F",
+                "jerseyNumber": "10",
+                "userCount": 1493926,
+                "gender": "M",
+                "sofascoreId": "Neymar",
+                "id": 124712,
+                "fieldTranslations": {
+                    "nameTranslation": {
+                        "ar": "\u0646\u064a\u0645\u0627\u0631",
+                        "bn": "\u09a8\u09c7\u0987\u09ae\u09be\u09b0",
+                        "hi": "\u0928\u0947\u092e\u093e\u0930",
+                        "ru": "\u041d\u0435\u0439\u043c\u0430\u0440"
+                    },
+                    "shortNameTranslation": {
+                        "ar": "\u0646\u064a\u0645\u0627\u0631",
+                        "bn": "\u09a8\u09c7\u0987\u09ae\u09be\u09b0",
+                        "hi": "\u0928\u0947\u092e\u093e\u0930",
+                        "ru": "\u041d\u0435\u0439\u043c\u0430\u0440"
+                    }
+                }
+            },
+            "isHome": false,
+            "shotType": "block",
+            "situation": "assisted",
+            "playerCoordinates": {
+                "x": 21.3,
+                "y": 46.5,
+                "z": 0
+            },
+            "bodyPart": "right-foot",
+            "goalMouthLocation": "low-right",
+            "goalMouthCoordinates": {
+                "x": 0,
+                "y": 47.2,
+                "z": 19
+            },
+            "blockCoordinates": {
+                "x": 16.2,
+                "y": 48,
+                "z": 0
+            },
+            "xg": 0.055820606648922,
+            "xgot": 0,
+            "goalkeeper": {
+                "name": "L\u00e9o Jardim",
+                "firstName": "Leo",
+                "lastName": "Jardim",
+                "slug": "leo-jardim",
+                "shortName": "L. Jardim",
+                "position": "G",
+                "jerseyNumber": "1",
+                "userCount": 6674,
+                "gender": "M",
+                "sofascoreId": "leocjardim",
+                "id": 595598,
+                "fieldTranslations": {
+                    "nameTranslation": {
+                        "ar": "\u0644\u064a\u0648 \u062c\u0627\u0631\u062f\u064a\u0645",
+                        "bn": "\u09b2\u09bf\u0993 \u099c\u09be\u09b0\u09cd\u09a6\u09bf\u09ae",
+                        "hi": "\u0932\u093f\u092f\u094b \u091c\u093e\u0930\u094d\u0921\u093f\u092e",
+                        "ru": "\u041b\u0435\u043e \u0416\u0430\u0440\u0434\u0438\u043d"
+                    },
+                    "shortNameTranslation": {
+                        "ar": "\u0644. \u062c\u0627\u0631\u062f\u064a\u0645",
+                        "bn": "\u098f\u09b2. \u099c\u09be\u09b0\u09cd\u09a6\u09bf\u09ae",
+                        "hi": "\u090f\u0932. \u091c\u093e\u0930\u094d\u0921\u093f\u092e",
+                        "ru": "\u041b. \u0416\u0430\u0440\u0434\u0438\u043d"
+                    }
+                }
+            },
+            "id": 7991744,
+            "time": 32,
+            "timeSeconds": 1918,
+            "draw": {
+                "start": {
+                    "x": 46.5,
+                    "y": 21.3
+                },
+                "block": {
+                    "x": 48,
+                    "y": 16.2
+                },
+                "end": {
+                    "x": 52.8,
+                    "y": 0
+                },
+                "goal": {
+                    "x": 52.8,
+                    "y": 81
+                }
+            },
+            "incidentType": "shot",
+            "reversedPeriodTime": 14,
+            "reversedPeriodTimeSeconds": 782,
+            "periodTimeSeconds": 1918
+        },
+        {
+            "player": {
+                "name": "Andr\u00e9s G\u00f3mez",
+                "firstName": "Andres",
+                "lastName": "Gomez",
+                "slug": "andres-gomez",
+                "shortName": "A. G\u00f3mez",
+                "position": "M",
+                "jerseyNumber": "11",
+                "userCount": 7367,
+                "gender": "M",
+                "sofascoreId": "rs5j7e",
+                "id": 1160386,
+                "fieldTranslations": {
+                    "nameTranslation": {
+                        "ar": "\u0623\u0646\u062f\u0631\u064a\u0633 \u063a\u0648\u0645\u064a\u0632",
+                        "bn": "\u0986\u09a8\u09cd\u09a6\u09cd\u09b0\u09c7\u09b8 \u0997\u09cb\u09ae\u09c7\u099c",
+                        "hi": "\u090f\u0928\u094d\u0921\u094d\u0930\u0947\u0938 \u0917\u094b\u092e\u0947\u091c\u093c",
+                        "ru": "\u0410\u043d\u0434\u0440\u0435\u0441 \u0413\u043e\u043c\u0435\u0441"
+                    },
+                    "shortNameTranslation": {
+                        "ar": "\u0623. \u063a\u0648\u0645\u064a\u0632",
+                        "bn": "\u098f. \u0997\u09cb\u09ae\u09c7\u099c",
+                        "hi": "\u090f. \u0917\u094b\u092e\u0947\u091c\u093c",
+                        "ru": "\u0410. \u0413\u043e\u043c\u0435\u0441"
+                    }
+                }
+            },
+            "isHome": true,
+            "shotType": "miss",
+            "situation": "assisted",
+            "playerCoordinates": {
+                "x": 26.9,
+                "y": 59.4,
+                "z": 0
+            },
+            "bodyPart": "left-foot",
+            "goalMouthLocation": "high-left",
+            "goalMouthCoordinates": {
+                "x": 0,
+                "y": 57,
+                "z": 93.1
+            },
+            "xg": 0.019575569778681,
+            "xgot": 0,
+            "goalkeeper": {
+                "name": "Gabriel Braz\u00e3o",
+                "firstName": "Gabriel",
+                "lastName": "Brazao",
+                "slug": "gabriel-brazao",
+                "shortName": "G. Braz\u00e3o",
+                "position": "G",
+                "jerseyNumber": "77",
+                "userCount": 4001,
+                "gender": "M",
+                "sofascoreId": "ee5sw8",
+                "id": 905448,
+                "fieldTranslations": {
+                    "nameTranslation": {
+                        "ar": "\u063a\u0627\u0628\u0631\u064a\u064a\u0644 \u0628\u0631\u0627\u0632\u0627\u0648",
+                        "bn": "\u0997\u09cd\u09af\u09be\u09ac\u09cd\u09b0\u09bf\u09af\u09bc\u09c7\u09b2 \u09ac\u09cd\u09b0\u09be\u099c\u09be\u0993",
+                        "hi": "\u0917\u0947\u092c\u094d\u0930\u093f\u092f\u0932 \u092c\u094d\u0930\u093e\u091c\u093c\u093e\u0913",
+                        "ru": "\u0413\u0430\u0431\u0440\u0438\u044d\u043b\u044c \u0411\u0440\u0430\u0437\u0430\u043e"
+                    },
+                    "shortNameTranslation": {
+                        "ar": "\u063a. \u0628\u0631\u0627\u0632\u0627\u0648",
+                        "bn": "\u099c\u09bf. \u09ac\u09cd\u09b0\u09be\u099c\u09be\u0993",
+                        "hi": "\u091c\u0940. \u092c\u094d\u0930\u093e\u091c\u093c\u093e\u0913",
+                        "ru": "\u0413. \u0411\u0440\u0430\u0437\u0430\u043e"
+                    }
+                }
+            },
+            "id": 7991740,
+            "time": 31,
+            "timeSeconds": 1840,
+            "draw": {
+                "start": {
+                    "x": 59.4,
+                    "y": 26.9
+                },
+                "end": {
+                    "x": 43,
+                    "y": 0
+                },
+                "goal": {
+                    "x": 43,
+                    "y": 6.9
+                }
+            },
+            "incidentType": "shot",
+            "reversedPeriodTime": 15,
+            "reversedPeriodTimeSeconds": 860,
+            "periodTimeSeconds": 1840
+        },
+        {
+            "player": {
+                "name": "Claudio Spinelli",
+                "slug": "claudio-spinelli",
+                "shortName": "C. Spinelli",
+                "position": "F",
+                "jerseyNumber": "77",
+                "userCount": 3658,
+                "gender": "M",
+                "sofascoreId": "k88xcj",
+                "id": 861297,
+                "fieldTranslations": {
+                    "nameTranslation": {
+                        "ar": "\u0643\u0644\u0648\u062f\u064a\u0648 \u0633\u0628\u064a\u0646\u064a\u0644\u0644\u064a",
+                        "ru": "\u041a\u043b\u0430\u0443\u0434\u0438\u043e \u0421\u043f\u0438\u043d\u0435\u043b\u043b\u0438"
+                    },
+                    "shortNameTranslation": {
+                        "ar": "\u0643. \u0633\u0628\u064a\u0646\u064a\u0644\u0644\u064a",
+                        "ru": "\u041a. \u0421\u043f\u0438\u043d\u0435\u043b\u043b\u0438"
+                    }
+                }
+            },
+            "isHome": true,
+            "shotType": "block",
+            "situation": "assisted",
+            "playerCoordinates": {
+                "x": 11.7,
+                "y": 69,
+                "z": 0
+            },
+            "bodyPart": "right-foot",
+            "goalMouthLocation": "low-left",
+            "goalMouthCoordinates": {
+                "x": 0,
+                "y": 53.8,
+                "z": 9.7
+            },
+            "blockCoordinates": {
+                "x": 10.8,
+                "y": 67.3,
+                "z": 0
+            },
+            "xg": 0.024389363825321,
+            "xgot": 0,
+            "goalkeeper": {
+                "name": "Gabriel Braz\u00e3o",
+                "firstName": "Gabriel",
+                "lastName": "Brazao",
+                "slug": "gabriel-brazao",
+                "shortName": "G. Braz\u00e3o",
+                "position": "G",
+                "jerseyNumber": "77",
+                "userCount": 4001,
+                "gender": "M",
+                "sofascoreId": "ee5sw8",
+                "id": 905448,
+                "fieldTranslations": {
+                    "nameTranslation": {
+                        "ar": "\u063a\u0627\u0628\u0631\u064a\u064a\u0644 \u0628\u0631\u0627\u0632\u0627\u0648",
+                        "bn": "\u0997\u09cd\u09af\u09be\u09ac\u09cd\u09b0\u09bf\u09af\u09bc\u09c7\u09b2 \u09ac\u09cd\u09b0\u09be\u099c\u09be\u0993",
+                        "hi": "\u0917\u0947\u092c\u094d\u0930\u093f\u092f\u0932 \u092c\u094d\u0930\u093e\u091c\u093c\u093e\u0913",
+                        "ru": "\u0413\u0430\u0431\u0440\u0438\u044d\u043b\u044c \u0411\u0440\u0430\u0437\u0430\u043e"
+                    },
+                    "shortNameTranslation": {
+                        "ar": "\u063a. \u0628\u0631\u0627\u0632\u0627\u0648",
+                        "bn": "\u099c\u09bf. \u09ac\u09cd\u09b0\u09be\u099c\u09be\u0993",
+                        "hi": "\u091c\u0940. \u092c\u094d\u0930\u093e\u091c\u093c\u093e\u0913",
+                        "ru": "\u0413. \u0411\u0440\u0430\u0437\u0430\u043e"
+                    }
+                }
+            },
+            "id": 7991741,
+            "time": 31,
+            "timeSeconds": 1808,
+            "draw": {
+                "start": {
+                    "x": 69,
+                    "y": 11.7
+                },
+                "block": {
+                    "x": 67.3,
+                    "y": 10.8
+                },
+                "end": {
+                    "x": 46.2,
+                    "y": 0
+                },
+                "goal": {
+                    "x": 46.2,
+                    "y": 90.3
+                }
+            },
+            "incidentType": "shot",
+            "reversedPeriodTime": 15,
+            "reversedPeriodTimeSeconds": 892,
+            "periodTimeSeconds": 1808
+        },
+        {
+            "player": {
+                "name": "Facundo Colidio",
+                "firstName": "",
+                "lastName": "",
+                "slug": "facundo-colidio",
+                "shortName": "F. Colidio",
+                "position": "F",
+                "jerseyNumber": "9",
+                "userCount": 3583,
+                "gender": "M",
+                "sofascoreId": "ekwriv",
+                "id": 927308,
+                "fieldTranslations": {
+                    "nameTranslation": {
+                        "ar": "\u0641\u0627\u0628\u0631\u064a\u0632\u064a",
+                        "ru": "\u0424\u0430\u043a\u0443\u043d\u0434\u043e \u041a\u043e\u043b\u0438\u0434\u0438\u043e"
+                    },
+                    "shortNameTranslation": {
+                        "ar": "\u0641\u0627\u0628\u0631\u064a\u0632\u064a",
+                        "ru": "\u0424. \u041a\u043e\u043b\u0438\u0434\u0438\u043e"
+                    }
+                }
+            },
+            "isHome": true,
+            "shotType": "miss",
+            "situation": "regular",
+            "playerCoordinates": {
+                "x": 8.4,
+                "y": 40.3,
+                "z": 0
+            },
+            "bodyPart": "right-foot",
+            "goalMouthLocation": "left",
+            "goalMouthCoordinates": {
+                "x": 0,
+                "y": 60.8,
+                "z": 5.6
+            },
+            "blockCoordinates": {
+                "x": 3.6,
+                "y": 39.7,
+                "z": 0
+            },
+            "xg": 0.084578178822994,
+            "xgot": 0,
+            "goalkeeper": {
+                "name": "Gabriel Braz\u00e3o",
+                "firstName": "Gabriel",
+                "lastName": "Brazao",
+                "slug": "gabriel-brazao",
+                "shortName": "G. Braz\u00e3o",
+                "position": "G",
+                "jerseyNumber": "77",
+                "userCount": 4001,
+                "gender": "M",
+                "sofascoreId": "ee5sw8",
+                "id": 905448,
+                "fieldTranslations": {
+                    "nameTranslation": {
+                        "ar": "\u063a\u0627\u0628\u0631\u064a\u064a\u0644 \u0628\u0631\u0627\u0632\u0627\u0648",
+                        "bn": "\u0997\u09cd\u09af\u09be\u09ac\u09cd\u09b0\u09bf\u09af\u09bc\u09c7\u09b2 \u09ac\u09cd\u09b0\u09be\u099c\u09be\u0993",
+                        "hi": "\u0917\u0947\u092c\u094d\u0930\u093f\u092f\u0932 \u092c\u094d\u0930\u093e\u091c\u093c\u093e\u0913",
+                        "ru": "\u0413\u0430\u0431\u0440\u0438\u044d\u043b\u044c \u0411\u0440\u0430\u0437\u0430\u043e"
+                    },
+                    "shortNameTranslation": {
+                        "ar": "\u063a. \u0628\u0631\u0627\u0632\u0627\u0648",
+                        "bn": "\u099c\u09bf. \u09ac\u09cd\u09b0\u09be\u099c\u09be\u0993",
+                        "hi": "\u091c\u0940. \u092c\u094d\u0930\u093e\u091c\u093c\u093e\u0913",
+                        "ru": "\u0413. \u0411\u0440\u0430\u0437\u0430\u043e"
+                    }
+                }
+            },
+            "id": 7991593,
+            "time": 27,
+            "timeSeconds": 1609,
+            "draw": {
+                "start": {
+                    "x": 40.3,
+                    "y": 8.4
+                },
+                "block": {
+                    "x": 39.7,
+                    "y": 3.6
+                },
+                "end": {
+                    "x": 39.2,
+                    "y": 0
+                },
+                "goal": {
+                    "x": 39.2,
+                    "y": 94.4
+                }
+            },
+            "incidentType": "shot",
+            "reversedPeriodTime": 19,
+            "reversedPeriodTimeSeconds": 1091,
+            "periodTimeSeconds": 1609
+        },
+        {
+            "player": {
+                "name": "Thiago Mendes",
+                "firstName": "Thiago",
+                "lastName": "Mendes",
+                "slug": "thiago-mendes",
+                "shortName": "T. Mendes",
+                "position": "M",
+                "jerseyNumber": "23",
+                "userCount": 2991,
+                "gender": "M",
+                "sofascoreId": "x2zwkt",
+                "id": 329303,
+                "fieldTranslations": {
+                    "nameTranslation": {
+                        "ar": "\u062a\u064a\u0627\u063a\u0648 \u0645\u064a\u0646\u062f\u064a\u0632",
+                        "bn": "\u09a5\u09bf\u09af\u09bc\u09be\u0997\u09cb \u09ae\u09c7\u09a8\u09cd\u09a1\u09c7\u09b8",
+                        "hi": "\u0925\u093f\u092f\u093e\u0917\u094b \u092e\u0947\u0902\u0921\u0947\u0938",
+                        "ru": "\u0422\u044c\u044f\u0433\u043e \u041c\u0435\u043d\u0434\u0435\u0441"
+                    },
+                    "shortNameTranslation": {
+                        "ar": "\u062a. \u0645\u064a\u0646\u062f\u064a\u0632",
+                        "bn": "\u099f\u09bf. \u09ae\u09c7\u09a8\u09cd\u09a1\u09c7\u09b8",
+                        "hi": "\u091f\u0940. \u092e\u0947\u0902\u0921\u0947\u0938",
+                        "ru": "\u0422. \u041c\u0435\u043d\u0434\u0435\u0441"
+                    }
+                }
+            },
+            "isHome": true,
+            "shotType": "miss",
+            "situation": "assisted",
+            "playerCoordinates": {
+                "x": 2.3,
+                "y": 42.6,
+                "z": 0
+            },
+            "bodyPart": "right-foot",
+            "goalMouthLocation": "right",
+            "goalMouthCoordinates": {
+                "x": 0,
+                "y": 29.8,
+                "z": 19.4
+            },
+            "blockCoordinates": {
+                "x": 2.3,
+                "y": 50.9,
+                "z": 0
+            },
+            "xg": 0.12776283919811,
+            "xgot": 0,
+            "goalkeeper": {
+                "name": "Gabriel Braz\u00e3o",
+                "firstName": "Gabriel",
+                "lastName": "Brazao",
+                "slug": "gabriel-brazao",
+                "shortName": "G. Braz\u00e3o",
+                "position": "G",
+                "jerseyNumber": "77",
+                "userCount": 4001,
+                "gender": "M",
+                "sofascoreId": "ee5sw8",
+                "id": 905448,
+                "fieldTranslations": {
+                    "nameTranslation": {
+                        "ar": "\u063a\u0627\u0628\u0631\u064a\u064a\u0644 \u0628\u0631\u0627\u0632\u0627\u0648",
+                        "bn": "\u0997\u09cd\u09af\u09be\u09ac\u09cd\u09b0\u09bf\u09af\u09bc\u09c7\u09b2 \u09ac\u09cd\u09b0\u09be\u099c\u09be\u0993",
+                        "hi": "\u0917\u0947\u092c\u094d\u0930\u093f\u092f\u0932 \u092c\u094d\u0930\u093e\u091c\u093c\u093e\u0913",
+                        "ru": "\u0413\u0430\u0431\u0440\u0438\u044d\u043b\u044c \u0411\u0440\u0430\u0437\u0430\u043e"
+                    },
+                    "shortNameTranslation": {
+                        "ar": "\u063a. \u0628\u0631\u0627\u0632\u0627\u0648",
+                        "bn": "\u099c\u09bf. \u09ac\u09cd\u09b0\u09be\u099c\u09be\u0993",
+                        "hi": "\u091c\u0940. \u092c\u094d\u0930\u093e\u091c\u093c\u093e\u0913",
+                        "ru": "\u0413. \u0411\u0440\u0430\u0437\u0430\u043e"
+                    }
+                }
+            },
+            "id": 7991592,
+            "time": 27,
+            "timeSeconds": 1606,
+            "draw": {
+                "start": {
+                    "x": 42.6,
+                    "y": 2.3
+                },
+                "block": {
+                    "x": 50.9,
+                    "y": 2.3
+                },
+                "end": {
+                    "x": 70.2,
+                    "y": 0
+                },
+                "goal": {
+                    "x": 70.2,
+                    "y": 80.6
+                }
+            },
+            "incidentType": "shot",
+            "reversedPeriodTime": 19,
+            "reversedPeriodTimeSeconds": 1094,
+            "periodTimeSeconds": 1606
+        },
+        {
+            "player": {
+                "name": "Facundo Colidio",
+                "firstName": "",
+                "lastName": "",
+                "slug": "facundo-colidio",
+                "shortName": "F. Colidio",
+                "position": "F",
+                "jerseyNumber": "9",
+                "userCount": 3583,
+                "gender": "M",
+                "sofascoreId": "ekwriv",
+                "id": 927308,
+                "fieldTranslations": {
+                    "nameTranslation": {
+                        "ar": "\u0641\u0627\u0628\u0631\u064a\u0632\u064a",
+                        "ru": "\u0424\u0430\u043a\u0443\u043d\u0434\u043e \u041a\u043e\u043b\u0438\u0434\u0438\u043e"
+                    },
+                    "shortNameTranslation": {
+                        "ar": "\u0641\u0627\u0628\u0631\u064a\u0632\u064a",
+                        "ru": "\u0424. \u041a\u043e\u043b\u0438\u0434\u0438\u043e"
+                    }
+                }
+            },
+            "isHome": true,
+            "shotType": "miss",
+            "situation": "assisted",
+            "playerCoordinates": {
+                "x": 7.7,
+                "y": 43.9,
+                "z": 0
+            },
+            "bodyPart": "head",
+            "goalMouthLocation": "left",
+            "goalMouthCoordinates": {
+                "x": 0,
+                "y": 59.8,
+                "z": 23.6
+            },
+            "blockCoordinates": {
+                "x": 1.6,
+                "y": 41.9,
+                "z": 0
+            },
+            "xg": 0.065747484564781,
+            "xgot": 0,
+            "goalkeeper": {
+                "name": "Gabriel Braz\u00e3o",
+                "firstName": "Gabriel",
+                "lastName": "Brazao",
+                "slug": "gabriel-brazao",
+                "shortName": "G. Braz\u00e3o",
+                "position": "G",
+                "jerseyNumber": "77",
+                "userCount": 4001,
+                "gender": "M",
+                "sofascoreId": "ee5sw8",
+                "id": 905448,
+                "fieldTranslations": {
+                    "nameTranslation": {
+                        "ar": "\u063a\u0627\u0628\u0631\u064a\u064a\u0644 \u0628\u0631\u0627\u0632\u0627\u0648",
+                        "bn": "\u0997\u09cd\u09af\u09be\u09ac\u09cd\u09b0\u09bf\u09af\u09bc\u09c7\u09b2 \u09ac\u09cd\u09b0\u09be\u099c\u09be\u0993",
+                        "hi": "\u0917\u0947\u092c\u094d\u0930\u093f\u092f\u0932 \u092c\u094d\u0930\u093e\u091c\u093c\u093e\u0913",
+                        "ru": "\u0413\u0430\u0431\u0440\u0438\u044d\u043b\u044c \u0411\u0440\u0430\u0437\u0430\u043e"
+                    },
+                    "shortNameTranslation": {
+                        "ar": "\u063a. \u0628\u0631\u0627\u0632\u0627\u0648",
+                        "bn": "\u099c\u09bf. \u09ac\u09cd\u09b0\u09be\u099c\u09be\u0993",
+                        "hi": "\u091c\u0940. \u092c\u094d\u0930\u093e\u091c\u093c\u093e\u0913",
+                        "ru": "\u0413. \u0411\u0440\u0430\u0437\u0430\u043e"
+                    }
+                }
+            },
+            "id": 7991586,
+            "time": 27,
+            "timeSeconds": 1604,
+            "draw": {
+                "start": {
+                    "x": 43.9,
+                    "y": 7.7
+                },
+                "block": {
+                    "x": 41.9,
+                    "y": 1.6
+                },
+                "end": {
+                    "x": 40.2,
+                    "y": 0
+                },
+                "goal": {
+                    "x": 40.2,
+                    "y": 76.4
+                }
+            },
+            "incidentType": "shot",
+            "reversedPeriodTime": 19,
+            "reversedPeriodTimeSeconds": 1096,
+            "periodTimeSeconds": 1604
+        },
+        {
+            "player": {
+                "name": "Gabriel Barbosa",
+                "firstName": "Gabriel",
+                "lastName": "Barbosa",
+                "slug": "gabriel-barbosa",
+                "shortName": "G. Barbosa",
+                "position": "F",
+                "jerseyNumber": "9",
+                "userCount": 41671,
+                "gender": "M",
+                "sofascoreId": "Gabigol",
+                "id": 358554,
+                "fieldTranslations": {
+                    "nameTranslation": {
+                        "ar": "\u063a\u0627\u0628\u0631\u064a\u064a\u0644 \u0628\u0627\u0631\u0628\u0648\u0633\u0627",
+                        "bn": "\u0997\u09cd\u09af\u09be\u09ac\u09cd\u09b0\u09bf\u09af\u09bc\u09c7\u09b2 \u09ac\u09be\u09b0\u09ac\u09cb\u09b8\u09be",
+                        "hi": "\u0917\u0947\u092c\u094d\u0930\u093f\u092f\u0932 \u092c\u093e\u0930\u092c\u094b\u0938\u093e",
+                        "ru": "\u0413\u0430\u0431\u0440\u0438\u044d\u043b\u044c \u0411\u0430\u0440\u0431\u043e\u0441\u0430"
+                    },
+                    "shortNameTranslation": {
+                        "ar": "\u063a. \u0628\u0627\u0631\u0628\u0648\u0633\u0627",
+                        "bn": "\u099c\u09bf. \u09ac\u09be\u09b0\u09ac\u09cb\u09b8\u09be",
+                        "hi": "\u091c\u0940. \u092c\u093e\u0930\u092c\u094b\u0938\u093e",
+                        "ru": "\u0413. \u0411\u0430\u0440\u0431\u043e\u0441\u0430"
+                    }
+                }
+            },
+            "isHome": false,
+            "shotType": "miss",
+            "situation": "assisted",
+            "playerCoordinates": {
+                "x": 8.7,
+                "y": 57.6,
+                "z": 0
+            },
+            "bodyPart": "right-foot",
+            "goalMouthLocation": "left",
+            "goalMouthCoordinates": {
+                "x": 0,
+                "y": 60,
+                "z": 4.2
+            },
+            "xg": 0.47685423493385,
+            "xgot": 0,
+            "goalkeeper": {
+                "name": "L\u00e9o Jardim",
+                "firstName": "Leo",
+                "lastName": "Jardim",
+                "slug": "leo-jardim",
+                "shortName": "L. Jardim",
+                "position": "G",
+                "jerseyNumber": "1",
+                "userCount": 6674,
+                "gender": "M",
+                "sofascoreId": "leocjardim",
+                "id": 595598,
+                "fieldTranslations": {
+                    "nameTranslation": {
+                        "ar": "\u0644\u064a\u0648 \u062c\u0627\u0631\u062f\u064a\u0645",
+                        "bn": "\u09b2\u09bf\u0993 \u099c\u09be\u09b0\u09cd\u09a6\u09bf\u09ae",
+                        "hi": "\u0932\u093f\u092f\u094b \u091c\u093e\u0930\u094d\u0921\u093f\u092e",
+                        "ru": "\u041b\u0435\u043e \u0416\u0430\u0440\u0434\u0438\u043d"
+                    },
+                    "shortNameTranslation": {
+                        "ar": "\u0644. \u062c\u0627\u0631\u062f\u064a\u0645",
+                        "bn": "\u098f\u09b2. \u099c\u09be\u09b0\u09cd\u09a6\u09bf\u09ae",
+                        "hi": "\u090f\u0932. \u091c\u093e\u0930\u094d\u0921\u093f\u092e",
+                        "ru": "\u041b. \u0416\u0430\u0440\u0434\u0438\u043d"
+                    }
+                }
+            },
+            "id": 7991396,
+            "time": 15,
+            "timeSeconds": 881,
+            "draw": {
+                "start": {
+                    "x": 57.6,
+                    "y": 8.7
+                },
+                "end": {
+                    "x": 40,
+                    "y": 0
+                },
+                "goal": {
+                    "x": 40,
+                    "y": 95.8
+                }
+            },
+            "incidentType": "shot",
+            "reversedPeriodTime": 31,
+            "reversedPeriodTimeSeconds": 1819,
+            "periodTimeSeconds": 881
+        },
+        {
+            "player": {
+                "name": "Thiago Mendes",
+                "firstName": "Thiago",
+                "lastName": "Mendes",
+                "slug": "thiago-mendes",
+                "shortName": "T. Mendes",
+                "position": "M",
+                "jerseyNumber": "23",
+                "userCount": 2991,
+                "gender": "M",
+                "sofascoreId": "x2zwkt",
+                "id": 329303,
+                "fieldTranslations": {
+                    "nameTranslation": {
+                        "ar": "\u062a\u064a\u0627\u063a\u0648 \u0645\u064a\u0646\u062f\u064a\u0632",
+                        "bn": "\u09a5\u09bf\u09af\u09bc\u09be\u0997\u09cb \u09ae\u09c7\u09a8\u09cd\u09a1\u09c7\u09b8",
+                        "hi": "\u0925\u093f\u092f\u093e\u0917\u094b \u092e\u0947\u0902\u0921\u0947\u0938",
+                        "ru": "\u0422\u044c\u044f\u0433\u043e \u041c\u0435\u043d\u0434\u0435\u0441"
+                    },
+                    "shortNameTranslation": {
+                        "ar": "\u062a. \u0645\u064a\u0646\u062f\u064a\u0632",
+                        "bn": "\u099f\u09bf. \u09ae\u09c7\u09a8\u09cd\u09a1\u09c7\u09b8",
+                        "hi": "\u091f\u0940. \u092e\u0947\u0902\u0921\u0947\u0938",
+                        "ru": "\u0422. \u041c\u0435\u043d\u0434\u0435\u0441"
+                    }
+                }
+            },
+            "isHome": true,
+            "shotType": "miss",
+            "situation": "regular",
+            "playerCoordinates": {
+                "x": 27.8,
+                "y": 52.9,
+                "z": 0
+            },
+            "bodyPart": "right-foot",
+            "goalMouthLocation": "high",
+            "goalMouthCoordinates": {
+                "x": 0,
+                "y": 48.6,
+                "z": 77.8
+            },
+            "xg": 0.016645390540361,
+            "xgot": 0,
+            "goalkeeper": {
+                "name": "Gabriel Braz\u00e3o",
+                "firstName": "Gabriel",
+                "lastName": "Brazao",
+                "slug": "gabriel-brazao",
+                "shortName": "G. Braz\u00e3o",
+                "position": "G",
+                "jerseyNumber": "77",
+                "userCount": 4001,
+                "gender": "M",
+                "sofascoreId": "ee5sw8",
+                "id": 905448,
+                "fieldTranslations": {
+                    "nameTranslation": {
+                        "ar": "\u063a\u0627\u0628\u0631\u064a\u064a\u0644 \u0628\u0631\u0627\u0632\u0627\u0648",
+                        "bn": "\u0997\u09cd\u09af\u09be\u09ac\u09cd\u09b0\u09bf\u09af\u09bc\u09c7\u09b2 \u09ac\u09cd\u09b0\u09be\u099c\u09be\u0993",
+                        "hi": "\u0917\u0947\u092c\u094d\u0930\u093f\u092f\u0932 \u092c\u094d\u0930\u093e\u091c\u093c\u093e\u0913",
+                        "ru": "\u0413\u0430\u0431\u0440\u0438\u044d\u043b\u044c \u0411\u0440\u0430\u0437\u0430\u043e"
+                    },
+                    "shortNameTranslation": {
+                        "ar": "\u063a. \u0628\u0631\u0627\u0632\u0627\u0648",
+                        "bn": "\u099c\u09bf. \u09ac\u09cd\u09b0\u09be\u099c\u09be\u0993",
+                        "hi": "\u091c\u0940. \u092c\u094d\u0930\u093e\u091c\u093c\u093e\u0913",
+                        "ru": "\u0413. \u0411\u0440\u0430\u0437\u0430\u043e"
+                    }
+                }
+            },
+            "id": 7991395,
+            "time": 14,
+            "timeSeconds": 824,
+            "draw": {
+                "start": {
+                    "x": 52.9,
+                    "y": 27.8
+                },
+                "end": {
+                    "x": 51.4,
+                    "y": 0
+                },
+                "goal": {
+                    "x": 51.4,
+                    "y": 22.2
+                }
+            },
+            "incidentType": "shot",
+            "reversedPeriodTime": 32,
+            "reversedPeriodTimeSeconds": 1876,
+            "periodTimeSeconds": 824
+        },
+        {
+            "player": {
+                "name": "Andr\u00e9s G\u00f3mez",
+                "firstName": "Andres",
+                "lastName": "Gomez",
+                "slug": "andres-gomez",
+                "shortName": "A. G\u00f3mez",
+                "position": "M",
+                "jerseyNumber": "11",
+                "userCount": 7367,
+                "gender": "M",
+                "sofascoreId": "rs5j7e",
+                "id": 1160386,
+                "fieldTranslations": {
+                    "nameTranslation": {
+                        "ar": "\u0623\u0646\u062f\u0631\u064a\u0633 \u063a\u0648\u0645\u064a\u0632",
+                        "bn": "\u0986\u09a8\u09cd\u09a6\u09cd\u09b0\u09c7\u09b8 \u0997\u09cb\u09ae\u09c7\u099c",
+                        "hi": "\u090f\u0928\u094d\u0921\u094d\u0930\u0947\u0938 \u0917\u094b\u092e\u0947\u091c\u093c",
+                        "ru": "\u0410\u043d\u0434\u0440\u0435\u0441 \u0413\u043e\u043c\u0435\u0441"
+                    },
+                    "shortNameTranslation": {
+                        "ar": "\u0623. \u063a\u0648\u0645\u064a\u0632",
+                        "bn": "\u098f. \u0997\u09cb\u09ae\u09c7\u099c",
+                        "hi": "\u090f. \u0917\u094b\u092e\u0947\u091c\u093c",
+                        "ru": "\u0410. \u0413\u043e\u043c\u0435\u0441"
+                    }
+                }
+            },
+            "isHome": true,
+            "shotType": "miss",
+            "situation": "assisted",
+            "playerCoordinates": {
+                "x": 20.3,
+                "y": 65.5,
+                "z": 0
+            },
+            "bodyPart": "right-foot",
+            "goalMouthLocation": "close-high",
+            "goalMouthCoordinates": {
+                "x": 0,
+                "y": 48.9,
+                "z": 58.3
+            },
+            "xg": 0.035248558968306,
+            "xgot": 0,
+            "goalkeeper": {
+                "name": "Gabriel Braz\u00e3o",
+                "firstName": "Gabriel",
+                "lastName": "Brazao",
+                "slug": "gabriel-brazao",
+                "shortName": "G. Braz\u00e3o",
+                "position": "G",
+                "jerseyNumber": "77",
+                "userCount": 4001,
+                "gender": "M",
+                "sofascoreId": "ee5sw8",
+                "id": 905448,
+                "fieldTranslations": {
+                    "nameTranslation": {
+                        "ar": "\u063a\u0627\u0628\u0631\u064a\u064a\u0644 \u0628\u0631\u0627\u0632\u0627\u0648",
+                        "bn": "\u0997\u09cd\u09af\u09be\u09ac\u09cd\u09b0\u09bf\u09af\u09bc\u09c7\u09b2 \u09ac\u09cd\u09b0\u09be\u099c\u09be\u0993",
+                        "hi": "\u0917\u0947\u092c\u094d\u0930\u093f\u092f\u0932 \u092c\u094d\u0930\u093e\u091c\u093c\u093e\u0913",
+                        "ru": "\u0413\u0430\u0431\u0440\u0438\u044d\u043b\u044c \u0411\u0440\u0430\u0437\u0430\u043e"
+                    },
+                    "shortNameTranslation": {
+                        "ar": "\u063a. \u0628\u0631\u0627\u0632\u0627\u0648",
+                        "bn": "\u099c\u09bf. \u09ac\u09cd\u09b0\u09be\u099c\u09be\u0993",
+                        "hi": "\u091c\u0940. \u092c\u094d\u0930\u093e\u091c\u093c\u093e\u0913",
+                        "ru": "\u0413. \u0411\u0440\u0430\u0437\u0430\u043e"
+                    }
+                }
+            },
+            "id": 7991376,
+            "time": 13,
+            "timeSeconds": 770,
+            "draw": {
+                "start": {
+                    "x": 65.5,
+                    "y": 20.3
+                },
+                "end": {
+                    "x": 51.1,
+                    "y": 0
+                },
+                "goal": {
+                    "x": 51.1,
+                    "y": 41.7
+                }
+            },
+            "incidentType": "shot",
+            "reversedPeriodTime": 33,
+            "reversedPeriodTimeSeconds": 1930,
+            "periodTimeSeconds": 770
+        },
+        {
+            "player": {
+                "name": "Facundo Colidio",
+                "firstName": "",
+                "lastName": "",
+                "slug": "facundo-colidio",
+                "shortName": "F. Colidio",
+                "position": "F",
+                "jerseyNumber": "9",
+                "userCount": 3583,
+                "gender": "M",
+                "sofascoreId": "ekwriv",
+                "id": 927308,
+                "fieldTranslations": {
+                    "nameTranslation": {
+                        "ar": "\u0641\u0627\u0628\u0631\u064a\u0632\u064a",
+                        "ru": "\u0424\u0430\u043a\u0443\u043d\u0434\u043e \u041a\u043e\u043b\u0438\u0434\u0438\u043e"
+                    },
+                    "shortNameTranslation": {
+                        "ar": "\u0641\u0627\u0628\u0631\u064a\u0632\u064a",
+                        "ru": "\u0424. \u041a\u043e\u043b\u0438\u0434\u0438\u043e"
+                    }
+                }
+            },
+            "isHome": true,
+            "shotType": "miss",
+            "situation": "assisted",
+            "playerCoordinates": {
+                "x": 13.8,
+                "y": 46.9,
+                "z": 0
+            },
+            "bodyPart": "left-foot",
+            "goalMouthLocation": "high-left",
+            "goalMouthCoordinates": {
+                "x": 0,
+                "y": 56.5,
+                "z": 95.8
+            },
+            "xg": 0.071439251303673,
+            "xgot": 0,
+            "goalkeeper": {
+                "name": "Gabriel Braz\u00e3o",
+                "firstName": "Gabriel",
+                "lastName": "Brazao",
+                "slug": "gabriel-brazao",
+                "shortName": "G. Braz\u00e3o",
+                "position": "G",
+                "jerseyNumber": "77",
+                "userCount": 4001,
+                "gender": "M",
+                "sofascoreId": "ee5sw8",
+                "id": 905448,
+                "fieldTranslations": {
+                    "nameTranslation": {
+                        "ar": "\u063a\u0627\u0628\u0631\u064a\u064a\u0644 \u0628\u0631\u0627\u0632\u0627\u0648",
+                        "bn": "\u0997\u09cd\u09af\u09be\u09ac\u09cd\u09b0\u09bf\u09af\u09bc\u09c7\u09b2 \u09ac\u09cd\u09b0\u09be\u099c\u09be\u0993",
+                        "hi": "\u0917\u0947\u092c\u094d\u0930\u093f\u092f\u0932 \u092c\u094d\u0930\u093e\u091c\u093c\u093e\u0913",
+                        "ru": "\u0413\u0430\u0431\u0440\u0438\u044d\u043b\u044c \u0411\u0440\u0430\u0437\u0430\u043e"
+                    },
+                    "shortNameTranslation": {
+                        "ar": "\u063a. \u0628\u0631\u0627\u0632\u0627\u0648",
+                        "bn": "\u099c\u09bf. \u09ac\u09cd\u09b0\u09be\u099c\u09be\u0993",
+                        "hi": "\u091c\u0940. \u092c\u094d\u0930\u093e\u091c\u093c\u093e\u0913",
+                        "ru": "\u0413. \u0411\u0440\u0430\u0437\u0430\u043e"
+                    }
+                }
+            },
+            "id": 7991299,
+            "time": 6,
+            "timeSeconds": 303,
+            "draw": {
+                "start": {
+                    "x": 46.9,
+                    "y": 13.8
+                },
+                "end": {
+                    "x": 43.5,
+                    "y": 0
+                },
+                "goal": {
+                    "x": 43.5,
+                    "y": 4.2
+                }
+            },
+            "incidentType": "shot",
+            "reversedPeriodTime": 40,
+            "reversedPeriodTimeSeconds": 2397,
+            "periodTimeSeconds": 303
+        },
+        {
+            "player": {
+                "name": "Claudio Spinelli",
+                "slug": "claudio-spinelli",
+                "shortName": "C. Spinelli",
+                "position": "F",
+                "jerseyNumber": "77",
+                "userCount": 3658,
+                "gender": "M",
+                "sofascoreId": "k88xcj",
+                "id": 861297,
+                "fieldTranslations": {
+                    "nameTranslation": {
+                        "ar": "\u0643\u0644\u0648\u062f\u064a\u0648 \u0633\u0628\u064a\u0646\u064a\u0644\u0644\u064a",
+                        "ru": "\u041a\u043b\u0430\u0443\u0434\u0438\u043e \u0421\u043f\u0438\u043d\u0435\u043b\u043b\u0438"
+                    },
+                    "shortNameTranslation": {
+                        "ar": "\u0643. \u0633\u0628\u064a\u0646\u064a\u0644\u0644\u064a",
+                        "ru": "\u041a. \u0421\u043f\u0438\u043d\u0435\u043b\u043b\u0438"
+                    }
+                }
+            },
+            "isHome": true,
+            "shotType": "miss",
+            "situation": "set-piece",
+            "playerCoordinates": {
+                "x": 9.5,
+                "y": 57.5,
+                "z": 0
+            },
+            "bodyPart": "head",
+            "goalMouthLocation": "left",
+            "goalMouthCoordinates": {
+                "x": 0,
+                "y": 73.6,
+                "z": 16.7
+            },
+            "blockCoordinates": {
+                "x": 11,
+                "y": 47.8,
+                "z": 0
+            },
+            "xg": 0.031814094632864,
+            "xgot": 0,
+            "goalkeeper": {
+                "name": "Gabriel Braz\u00e3o",
+                "firstName": "Gabriel",
+                "lastName": "Brazao",
+                "slug": "gabriel-brazao",
+                "shortName": "G. Braz\u00e3o",
+                "position": "G",
+                "jerseyNumber": "77",
+                "userCount": 4001,
+                "gender": "M",
+                "sofascoreId": "ee5sw8",
+                "id": 905448,
+                "fieldTranslations": {
+                    "nameTranslation": {
+                        "ar": "\u063a\u0627\u0628\u0631\u064a\u064a\u0644 \u0628\u0631\u0627\u0632\u0627\u0648",
+                        "bn": "\u0997\u09cd\u09af\u09be\u09ac\u09cd\u09b0\u09bf\u09af\u09bc\u09c7\u09b2 \u09ac\u09cd\u09b0\u09be\u099c\u09be\u0993",
+                        "hi": "\u0917\u0947\u092c\u094d\u0930\u093f\u092f\u0932 \u092c\u094d\u0930\u093e\u091c\u093c\u093e\u0913",
+                        "ru": "\u0413\u0430\u0431\u0440\u0438\u044d\u043b\u044c \u0411\u0440\u0430\u0437\u0430\u043e"
+                    },
+                    "shortNameTranslation": {
+                        "ar": "\u063a. \u0628\u0631\u0627\u0632\u0627\u0648",
+                        "bn": "\u099c\u09bf. \u09ac\u09cd\u09b0\u09be\u099c\u09be\u0993",
+                        "hi": "\u091c\u0940. \u092c\u094d\u0930\u093e\u091c\u093c\u093e\u0913",
+                        "ru": "\u0413. \u0411\u0440\u0430\u0437\u0430\u043e"
+                    }
+                }
+            },
+            "id": 7991295,
+            "time": 3,
+            "timeSeconds": 179,
+            "draw": {
+                "start": {
+                    "x": 57.5,
+                    "y": 9.5
+                },
+                "block": {
+                    "x": 47.8,
+                    "y": 11
+                },
+                "end": {
+                    "x": 26.4,
+                    "y": 0
+                },
+                "goal": {
+                    "x": 26.4,
+                    "y": 83.3
+                }
+            },
+            "incidentType": "shot",
+            "reversedPeriodTime": 43,
+            "reversedPeriodTimeSeconds": 2521,
+            "periodTimeSeconds": 179
+        }
+    ]
+}

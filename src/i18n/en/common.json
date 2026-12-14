@@ -2,10 +2,13 @@
   "appTitle": "xG Insight",
   "search": {
     "title": "Analyze a match",
-    "subtitle": "Paste a Sofascore match URL or event ID, or type a team name to browse their matches.",
+    "subtitle": "Paste a {{source}} match URL or event ID, or type a team name to browse their matches.",
     "placeholder": "Match URL, event ID or team name",
     "cta": "Search",
-    "invalid": "Please enter a valid Sofascore match URL, event ID or team name."
+    "invalid": "Please enter a valid {{source}} match URL, event ID or team name."
+  },
+  "source": {
+    "label": "Data source"
   },
   "teamsModal": {
     "title": "Teams",
@@ -59,7 +62,14 @@
     "xgot": "xGOT",
     "result": "Result",
     "previous": "Previous shot",
-    "next": "Next shot"
+    "next": "Next shot",
+    "types": {
+      "goal": "Goal",
+      "save": "Saved",
+      "miss": "Missed",
+      "block": "Blocked",
+      "post": "Post"
+    }
   },
   "threshold": {
     "label": "Minimum xG",

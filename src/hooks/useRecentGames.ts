@@ -1,10 +1,13 @@
 import { useCallback, useSyncExternalStore } from "react";
+import { type Source, parseSource } from "../lib/sources";
 
 const STORAGE_KEY = "xg-insight:recent-games";
 const MAX_GAMES = 10;
 
 export interface RecentGame {
   eventId: string;
+  /** Entries saved before multi-source support have no source and are Sofascore. */
+  source?: Source;
   homeTeamName: string;
   awayTeamName: string;
   tournamentName: string;
@@ -56,7 +59,9 @@ const emptySnapshot: RecentGame[] = [];
 
 export function addRecentGame(game: RecentGame) {
   const current = readStorage();
-  const filtered = current.filter((g) => g.eventId !== game.eventId);
+  const filtered = current.filter(
+    (g) => !(g.eventId === game.eventId && parseSource(g.source) === parseSource(game.source))
+  );
   const next = [game, ...filtered].slice(0, MAX_GAMES);
   writeStorage(next);
   emitChange();

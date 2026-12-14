@@ -2,6 +2,7 @@ import { Link, useLocation } from "react-router";
 import { Plus, SlidersHorizontal } from "lucide-react";
 import { IconButton } from "../ui/IconButton";
 import { useTranslation } from "react-i18next";
+import { SourceToggle } from "./SourceToggle";
 
 type HeaderProps = {
   onOpenFilters: () => void;
@@ -19,6 +20,7 @@ export function Header({ onOpenFilters }: HeaderProps) {
           {t("appTitle")}
         </h1>
         <nav className="flex items-center gap-2">
+          <SourceToggle />
           {onMatchRoute ? (
             <IconButton label={t("filters")} onClick={onOpenFilters}>
               <SlidersHorizontal className="h-5 w-5" aria-hidden="true" />

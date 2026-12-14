@@ -6,12 +6,16 @@ import { Button } from "../components/ui/Button";
 import { RecentGamesCard } from "../components/cards/RecentGamesCard";
 import { TeamsModal } from "../components/search/TeamsModal";
 import { MatchesModal } from "../components/search/MatchesModal";
-import { extractMatchId } from "../lib/parseMatchUrl";
+import { useSource } from "../hooks/useSource";
+import { parseMatchInput } from "../lib/parseMatchUrl";
+import { getSourceMeta, matchPath } from "../lib/sources";
 import type { TeamSearchResult } from "../types/teamSearch";
 
 export function SearchPage() {
   const { t } = useTranslation();
   const navigate = useNavigate();
+  const { source } = useSource();
+  const sourceLabel = getSourceMeta(source).label;
   const [value, setValue] = useState("");
   const [error, setError] = useState<string | null>(null);
   const [teamsOpen, setTeamsOpen] = useState(false);
@@ -23,14 +27,14 @@ export function SearchPage() {
     event.preventDefault();
     const trimmed = value.trim();
     if (!trimmed) {
-      setError(t("search.invalid"));
+      setError(t("search.invalid", { source: sourceLabel }));
       return;
     }
 
-    const id = extractMatchId(trimmed);
-    if (id) {
+    const parsed = parseMatchInput(trimmed, source);
+    if (parsed) {
       setError(null);
-      navigate(`/match/${id}`);
+      navigate(matchPath(parsed.id, parsed.source));
       return;
     }
 
@@ -43,7 +47,7 @@ export function SearchPage() {
     <main className="mx-auto flex w-full max-w-200 flex-1 flex-col gap-6 px-4 py-10">
       <div className="flex flex-col gap-2 text-center sm:text-left">
         <h2 className="text-2xl font-bold tracking-tight text-text">{t("search.title")}</h2>
-        <p className="text-sm text-text-dim">{t("search.subtitle")}</p>
+        <p className="text-sm text-text-dim">{t("search.subtitle", { source: sourceLabel })}</p>
       </div>
       <form
         onSubmit={submit}
@@ -88,6 +92,7 @@ export function SearchPage() {
         open={teamsOpen}
         onClose={() => setTeamsOpen(false)}
         query={teamQuery}
+        source={source}
         onSelectTeam={(team) => {
           setSelectedTeam(team);
           setTeamsOpen(false);
@@ -97,6 +102,7 @@ export function SearchPage() {
       <MatchesModal
         open={matchesOpen}
         onClose={() => setMatchesOpen(false)}
+        source={source}
         teamId={selectedTeam?.id ?? null}
         teamName={selectedTeam?.name ?? null}
       />

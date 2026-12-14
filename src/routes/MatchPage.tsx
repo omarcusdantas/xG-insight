@@ -10,6 +10,7 @@ import { TeamSelector } from "../components/layout/TeamSelector";
 import { TeamStatsCard } from "../components/cards/TeamStatsCard";
 import { useMatchStats } from "../hooks/useMatchStats";
 import { useRootContext } from "../hooks/useRootContext";
+import { useSource } from "../hooks/useSource";
 import { addRecentGame } from "../hooks/useRecentGames";
 import { useTranslation } from "react-i18next";
 
@@ -18,12 +19,14 @@ import type { MatchData } from "../lib/matchLoader";
 export function MatchPage() {
   const { shots, eventInfo } = useLoaderData() as MatchData;
   const { id } = useParams();
+  const { source } = useSource();
 
   useEffect(() => {
     if (!id) return;
     const d = new Date(eventInfo.startTimestamp * 1000);
     addRecentGame({
       eventId: id,
+      source,
       homeTeamName: eventInfo.homeTeamName,
       awayTeamName: eventInfo.awayTeamName,
       tournamentName: eventInfo.tournamentName,
@@ -33,11 +36,11 @@ export function MatchPage() {
         year: "numeric",
       }),
     });
-  }, [id, eventInfo]);
+  }, [id, source, eventInfo]);
 
   return (
     <MatchProvider
-      key={id}
+      key={`${source}:${id}`}
       shots={shots}
       homeTeamName={eventInfo.homeTeamName}
       awayTeamName={eventInfo.awayTeamName}

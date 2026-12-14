@@ -2,10 +2,13 @@
   "appTitle": "xG Insight",
   "search": {
     "title": "Analise uma partida",
-    "subtitle": "Cole uma URL de partida do Sofascore ou o ID do evento, ou digite o nome de um time para ver suas partidas.",
+    "subtitle": "Cole uma URL de partida do {{source}} ou o ID do evento, ou digite o nome de um time para ver suas partidas.",
     "placeholder": "URL da partida, ID do evento ou nome do time",
     "cta": "Buscar",
-    "invalid": "Informe uma URL de partida do Sofascore, ID de evento ou nome de time válido."
+    "invalid": "Informe uma URL de partida do {{source}}, ID de evento ou nome de time válido."
+  },
+  "source": {
+    "label": "Fonte de dados"
   },
   "teamsModal": {
     "title": "Times",
@@ -59,7 +62,14 @@
     "xgot": "xGOT",
     "result": "Resultado",
     "previous": "Finalização anterior",
-    "next": "Próxima finalização"
+    "next": "Próxima finalização",
+    "types": {
+      "goal": "Gol",
+      "save": "Defendida",
+      "miss": "Para fora",
+      "block": "Bloqueada",
+      "post": "Trave"
+    }
   },
   "threshold": {
     "label": "xG mínimo",

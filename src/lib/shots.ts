@@ -5,7 +5,7 @@ export function filterShots(shots: Shot[], threshold: number, team: Team): Shot[
   return shots
     .filter((s) => roundXg(s.xg, 2) >= threshold)
     .filter((s) => (team === "home" ? s.isHome : !s.isHome))
-    .sort((a, b) => a.time - b.time);
+    .sort((a, b) => a.time - b.time || (a.addedTime ?? 0) - (b.addedTime ?? 0));
 }
 
 export function splitByTeam(shots: Shot[]): {

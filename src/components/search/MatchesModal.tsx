@@ -3,16 +3,18 @@ import { useNavigate } from "react-router";
 import { useTranslation } from "react-i18next";
 import { Modal } from "../ui/Modal";
 import { fetchTeamLastEvents } from "../../lib/fetchTeamLastEvents";
+import { type Source, matchPath } from "../../lib/sources";
 import type { TeamEvent } from "../../types/teamLastEvents";
 
 interface MatchesModalProps {
   open: boolean;
   onClose: () => void;
+  source: Source;
   teamId: number | null;
   teamName: string | null;
 }
 
-export function MatchesModal({ open, onClose, teamId, teamName }: MatchesModalProps) {
+export function MatchesModal({ open, onClose, source, teamId, teamName }: MatchesModalProps) {
   const { t } = useTranslation();
   const navigate = useNavigate();
   const [events, setEvents] = useState<TeamEvent[] | null>(null);
@@ -27,7 +29,7 @@ export function MatchesModal({ open, onClose, teamId, teamName }: MatchesModalPr
     setError(null);
     setEvents(null);
 
-    fetchTeamLastEvents(teamId)
+    fetchTeamLastEvents(teamId, source)
       .then((data) => {
         if (!controller.signal.aborted) setEvents(data);
       })
@@ -39,7 +41,7 @@ export function MatchesModal({ open, onClose, teamId, teamName }: MatchesModalPr
       });
 
     return () => controller.abort();
-  }, [open, teamId, t]);
+  }, [open, teamId, source, t]);
 
   return (
     <Modal open={open} onClose={onClose} title={t("matchesModal.title")}>
@@ -67,7 +69,13 @@ export function MatchesModal({ open, onClose, teamId, teamName }: MatchesModalPr
         ) : (
           <ul role="list" className="flex flex-col gap-1">
             {events.map((event) => (
-              <MatchRow key={event.id} event={event} onNavigate={onClose} navigate={navigate} />
+              <MatchRow
+                key={event.id}
+                event={event}
+                source={source}
+                onNavigate={onClose}
+                navigate={navigate}
+              />
             ))}
           </ul>
         )}
@@ -78,11 +86,12 @@ export function MatchesModal({ open, onClose, teamId, teamName }: MatchesModalPr
 
 interface MatchRowProps {
   event: TeamEvent;
+  source: Source;
   onNavigate: () => void;
   navigate: ReturnType<typeof useNavigate>;
 }
 
-function MatchRow({ event, onNavigate, navigate }: MatchRowProps) {
+function MatchRow({ event, source, onNavigate, navigate }: MatchRowProps) {
   const { t } = useTranslation();
   const date = new Date(event.startTimestamp * 1000);
   const dateLabel = date.toLocaleDateString(undefined, {
@@ -101,7 +110,7 @@ function MatchRow({ event, onNavigate, navigate }: MatchRowProps) {
         type="button"
         onClick={() => {
           onNavigate();
-          navigate(`/match/${event.id}`);
+          navigate(matchPath(event.id, source));
         }}
         className="flex w-full flex-col gap-0.5 rounded-lg px-3 py-2 text-left transition-colors hover:bg-surface-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-bg"
       >
